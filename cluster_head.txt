@@ -1,0 +1,5867 @@
+
+🔹 Paragraph 1: Head Cluster P1_C1
+  1. JONES
+  2. his
+  3. he
+  4. his
+  5. himself
+  6. his
+
+🔹 Paragraph 2: Head Cluster P2_C1
+  1. dream
+  2. it
+
+🔹 Paragraph 2: Head Cluster P2_C2
+  1. Major
+  2. Major
+  3. he
+  4. he
+  5. he
+
+🔹 Paragraph 3: Head Cluster P3_C1
+  1. Major
+  2. his
+  3. He
+  4. he
+  5. his
+
+🔹 Paragraph 3: Head Cluster P3_C2
+  1. animals
+  2. themselves
+  3. their
+
+🔹 Paragraph 3: Head Cluster P3_C3
+  1. barn
+  2. platform
+
+🔹 Paragraph 3: Head Cluster P3_C4
+  1. hens
+  2. themselves
+
+🔹 Paragraph 3: Head Cluster P3_C5
+  1. pigs
+  2. pigs
+
+🔹 Paragraph 3: Head Cluster P3_C6
+  1. horses
+  2. their
+  3. horses
+
+🔹 Paragraph 3: Head Cluster P3_C7
+  1. Clover
+  2. Clover
+  3. her
+  4. her
+
+🔹 Paragraph 3: Head Cluster P3_C8
+  1. Boxer
+  2. his
+  3. him
+  4. he
+  5. he
+  6. his
+  7. Boxer
+
+🔹 Paragraph 3: Head Cluster P3_C9
+  1. Benjamin
+  2. Benjamin
+  3. He
+  4. he
+  5. he
+  6. him
+  7. he
+  8. he
+  9. he
+  10. he
+  11. he
+
+🔹 Paragraph 3: Head Cluster P3_C10
+  1. talked
+  2. it
+
+🔹 Paragraph 3: Head Cluster P3_C11
+  1. farm
+  2. farm
+
+🔹 Paragraph 3: Head Cluster P3_C12
+  1. admitting
+  2. it
+
+🔹 Paragraph 3: Head Cluster P3_C13
+  1. two
+  2. their
+
+🔹 Paragraph 4: Head Cluster P4_C1
+  1. brood
+  2. their
+  3. they
+  4. ducklings
+
+🔹 Paragraph 4: Head Cluster P4_C2
+  1. horses
+  2. them
+
+🔹 Paragraph 4: Head Cluster P4_C3
+  1. Clover
+  2. her
+  3. Clover
+
+🔹 Paragraph 4: Head Cluster P4_C4
+  1. sort
+  2. it
+
+🔹 Paragraph 4: Head Cluster P4_C5
+  1. Mollie
+  2. She
+  3. her
+
+🔹 Paragraph 4: Head Cluster P4_C6
+  1. mane
+  2. it
+
+🔹 Paragraph 4: Head Cluster P4_C7
+  1. cat
+  2. herself
+  3. she
+
+🔹 Paragraph 4: Head Cluster P4_C8
+  1. Jones
+  2. Major
+  3. he
+
+🔹 Paragraph 5: Head Cluster P5_C1
+  1. animals
+  2. they
+  3. themselves
+
+🔹 Paragraph 5: Head Cluster P5_C2
+  1. Major
+  2. he
+  3. his
+
+🔹 Paragraph 6: Head Cluster P6_C1
+  1. Comrades
+  2. you
+  3. comrades
+  4. you
+  5. you
+  6. you
+
+🔹 Paragraph 6: Head Cluster P6_C2
+  1. I
+  2. I
+  3. I
+  4. I
+  5. I
+  6. I
+  7. I
+  8. my
+  9. I
+  10. I
+  11. I
+  12. I
+  13. my
+  14. I
+  15. I
+  16. I
+  17. I
+
+🔹 Paragraph 6: Head Cluster P6_C3
+  1. dream
+  2. dream
+
+🔹 Paragraph 6: Head Cluster P6_C4
+  1. understand
+  2. this
+
+🔹 Paragraph 7: Head Cluster P7_C1
+  1. ours
+  2. us
+  3. our
+  4. We
+  5. we
+  6. our
+  7. us
+  8. our
+  9. we
+
+🔹 Paragraph 7: Head Cluster P7_C2
+  1. life
+  2. lives
+
+🔹 Paragraph 7: Head Cluster P7_C3
+  1. those
+  2. our
+
+🔹 Paragraph 7: Head Cluster P7_C4
+  1. animal
+  2. he
+
+🔹 Paragraph 7: Head Cluster P7_C5
+  1. England
+  2. England
+
+🔹 Paragraph 7: Head Cluster P7_C6
+  1. is
+  2. that
+
+🔹 Paragraph 8: Head Cluster P8_C1
+  1. land
+  2. it
+  3. it
+  4. it
+
+🔹 Paragraph 8: Head Cluster P8_C2
+  1. soil
+  2. its
+  3. it
+
+🔹 Paragraph 8: Head Cluster P8_C3
+  1. ours
+  2. ours
+  3. our
+  4. we
+  5. our
+  6. us
+  7. we
+
+🔹 Paragraph 8: Head Cluster P8_C4
+  1. horses
+  2. all
+
+🔹 Paragraph 8: Head Cluster P8_C5
+  1. comrades
+  2. comrades
+
+🔹 Paragraph 8: Head Cluster P8_C6
+  1. answer
+  2. It
+
+🔹 Paragraph 9: Head Cluster P9_C1
+  1. Man
+  2. He
+  3. he
+  4. he
+  5. he
+  6. he
+  7. He
+  8. he
+  9. he
+  10. himself
+
+🔹 Paragraph 9: Head Cluster P9_C2
+  1. animals
+  2. them
+  3. them
+  4. them
+
+🔹 Paragraph 9: Head Cluster P9_C3
+  1. Our
+  2. our
+  3. us
+
+🔹 Paragraph 9: Head Cluster P9_C4
+  1. soil
+  2. it
+
+🔹 Paragraph 9: Head Cluster P9_C5
+  1. I
+  2. me
+
+🔹 Paragraph 9: Head Cluster P9_C6
+  1. cows
+  2. you
+
+🔹 Paragraph 9: Head Cluster P9_C7
+  1. milk
+  2. it
+
+🔹 Paragraph 9: Head Cluster P9_C8
+  1. hens
+  2. you
+
+🔹 Paragraph 9: Head Cluster P9_C9
+  1. year
+  2. year
+
+🔹 Paragraph 9: Head Cluster P9_C10
+  1. eggs
+  2. eggs
+
+🔹 Paragraph 9: Head Cluster P9_C11
+  1. Jones
+  2. his
+
+🔹 Paragraph 9: Head Cluster P9_C12
+  1. you
+  2. Clover
+  3. you
+  4. your
+  5. you
+  6. your
+  7. your
+  8. you
+  9. your
+
+🔹 Paragraph 9: Head Cluster P9_C13
+  1. foals
+  2. them
+
+🔹 Paragraph 10: Head Cluster P10_C1
+  1. lives
+  2. their
+
+🔹 Paragraph 10: Head Cluster P10_C2
+  1. myself
+  2. I
+  3. I
+  4. I
+  5. me
+
+🔹 Paragraph 10: Head Cluster P10_C3
+  1. we
+  2. porkers
+  3. you
+  4. your
+
+🔹 Paragraph 10: Head Cluster P10_C4
+  1. scream
+  2. horror
+
+🔹 Paragraph 10: Head Cluster P10_C5
+  1. You
+  2. Boxer
+  3. yours
+  4. you
+  5. your
+  6. you
+
+🔹 Paragraph 10: Head Cluster P10_C6
+  1. muscles
+  2. their
+
+🔹 Paragraph 10: Head Cluster P10_C7
+  1. dogs
+  2. they
+  3. their
+  4. them
+
+🔹 Paragraph 10: Head Cluster P10_C8
+  1. Jones
+  2. Jones
+
+🔹 Paragraph 11: Head Cluster P11_C1
+  1. ours
+  2. our
+  3. our
+  4. we
+  5. we
+
+🔹 Paragraph 11: Head Cluster P11_C2
+  1. comrades
+  2. you
+  3. comrades
+  4. your
+  5. comrades
+  6. your
+  7. you
+
+🔹 Paragraph 11: Head Cluster P11_C3
+  1. my
+  2. I
+  3. I
+  4. I
+  5. my
+  6. mine
+
+🔹 Paragraph 11: Head Cluster P11_C4
+  1. Rebellion
+  2. Rebellion
+  3. it
+
+🔹 Paragraph 11: Head Cluster P11_C5
+  1. message
+  2. message
+
+🔹 Paragraph 11: Head Cluster P11_C6
+  1. struggle
+  2. it
+
+🔹 Paragraph 12: Head Cluster P12_C1
+  1. comrades
+  2. your
+  3. you
+
+🔹 Paragraph 12: Head Cluster P12_C2
+  1. Man
+  2. one
+
+🔹 Paragraph 12: Head Cluster P12_C3
+  1. Man
+  2. himself
+
+🔹 Paragraph 13: Head Cluster P13_C1
+  1. rats
+  2. their
+  3. their
+  4. them
+  5. their
+  6. rats
+  7. their
+
+🔹 Paragraph 13: Head Cluster P13_C2
+  1. Major
+  2. him
+  3. Major
+  4. his
+
+🔹 Paragraph 13: Head Cluster P13_C3
+  1. holes
+  2. holes
+
+🔹 Paragraph 14: Head Cluster P14_C1
+  1. creatures
+  2. they
+
+🔹 Paragraph 14: Head Cluster P14_C2
+  1. our
+  2. our
+
+🔹 Paragraph 14: Head Cluster P14_C3
+  1. point
+  2. it
+
+🔹 Paragraph 14: Head Cluster P14_C4
+  1. he
+  2. I
+
+🔹 Paragraph 16: Head Cluster P16_C1
+  1. I
+  2. I
+
+🔹 Paragraph 16: Head Cluster P16_C2
+  1. Man
+  2. his
+  3. Man
+  4. him
+  5. him
+  6. his
+  7. Man
+
+🔹 Paragraph 16: Head Cluster P16_C3
+  1. your
+  2. you
+
+🔹 Paragraph 16: Head Cluster P16_C4
+  1. animal
+  2. his
+
+🔹 Paragraph 16: Head Cluster P16_C5
+  1. we
+  2. we
+
+🔹 Paragraph 17: Head Cluster P17_C1
+  1. comrades
+  2. you
+  3. you
+  4. you
+  5. comrades
+  6. you
+  7. you
+  8. yourselves
+
+🔹 Paragraph 17: Head Cluster P17_C2
+  1. I
+  2. my
+  3. I
+  4. me
+  5. I
+  6. I
+  7. my
+  8. I
+  9. my
+  10. my
+  11. me
+  12. my
+  13. I
+  14. I
+  15. I
+  16. my
+  17. I
+
+🔹 Paragraph 17: Head Cluster P17_C3
+  1. dream
+  2. dream
+  3. It
+  4. it
+  5. dream
+
+🔹 Paragraph 17: Head Cluster P17_C4
+  1. earth
+  2. it
+
+🔹 Paragraph 17: Head Cluster P17_C5
+  1. mother
+  2. they
+
+🔹 Paragraph 17: Head Cluster P17_C6
+  1. song
+  2. tune
+  3. it
+  4. it
+  5. song
+  6. song
+  7. tune
+  8. it
+  9. It
+
+🔹 Paragraph 17: Head Cluster P17_C7
+  1. night
+  2. night
+
+🔹 Paragraph 17: Head Cluster P17_C8
+  1. words
+  2. words
+
+🔹 Paragraph 18: Head Cluster P18_C1
+  1. Major
+  2. his
+  3. he
+  4. his
+  5. he
+
+🔹 Paragraph 18: Head Cluster P18_C2
+  1. voice
+  2. it
+
+🔹 Paragraph 36: Head Cluster P36_C1
+  1. Purer
+  2. its
+
+🔹 Paragraph 37: Head Cluster P37_C1
+  1. Sweeter
+  2. its
+
+🔹 Paragraph 39: Head Cluster P39_C1
+  1. we
+  2. we
+
+🔹 Paragraph 39: Head Cluster P39_C2
+  1. day
+  2. it
+
+🔹 Paragraph 46: Head Cluster P46_C1
+  1. animals
+  2. they
+  3. themselves
+  4. them
+  5. they
+  6. They
+  7. they
+  8. they
+
+🔹 Paragraph 46: Head Cluster P46_C2
+  1. song
+  2. it
+  3. song
+  4. it
+  5. it
+  6. it
+  7. it
+  8. it
+  9. song
+  10. it
+  11. it
+
+🔹 Paragraph 47: Head Cluster P47_C1
+  1. Jones
+  2. He
+  3. his
+  4. his
+
+🔹 Paragraph 47: Head Cluster P47_C2
+  1. pellets
+  2. themselves
+
+🔹 Paragraph 47: Head Cluster P47_C3
+  1. birds
+  2. their
+
+🔹 Paragraph 48: Head Cluster P48_C1
+  1. Major
+  2. his
+  3. His
+
+🔹 Paragraph 49: Head Cluster P49_C1
+  1. animals
+  2. They
+  3. they
+  4. their
+  5. they
+  6. their
+  7. others
+
+🔹 Paragraph 49: Head Cluster P49_C2
+  1. Major
+  2. Major
+
+🔹 Paragraph 49: Head Cluster P49_C3
+  1. Rebellion
+  2. it
+  3. it
+
+🔹 Paragraph 49: Head Cluster P49_C4
+  1. pigs
+  2. animals
+  3. pigs
+
+🔹 Paragraph 49: Head Cluster P49_C5
+  1. Napoleon
+  2. Napoleon
+  3. his
+  4. Napoleon
+
+🔹 Paragraph 49: Head Cluster P49_C6
+  1. farm
+  2. farm
+  3. farm
+
+🔹 Paragraph 49: Head Cluster P49_C7
+  1. boars
+  2. Snowball
+
+🔹 Paragraph 49: Head Cluster P49_C8
+  1. pigs
+  2. them
+
+🔹 Paragraph 49: Head Cluster P49_C9
+  1. pig
+  2. He
+  3. he
+  4. he
+  5. his
+  6. Squealer
+  7. he
+
+🔹 Paragraph 50: Head Cluster P50_C1
+  1. three
+  2. they
+  3. they
+  4. they
+  5. they
+
+🔹 Paragraph 50: Head Cluster P50_C2
+  1. Major
+  2. Jones
+  3. Jones
+  4. Jones
+  5. he
+
+🔹 Paragraph 50: Head Cluster P50_C3
+  1. Animalism
+  2. Animalism
+  3. Animalism
+
+🔹 Paragraph 50: Head Cluster P50_C4
+  1. animals
+  2. us
+  3. we
+
+🔹 Paragraph 50: Head Cluster P50_C5
+  1. we
+  2. we
+
+🔹 Paragraph 50: Head Cluster P50_C6
+  1. Rebellion
+  2. it
+  3. Rebellion
+
+🔹 Paragraph 50: Head Cluster P50_C7
+  1. pigs
+  2. them
+
+🔹 Paragraph 50: Head Cluster P50_C8
+  1. Mollie
+  2. she
+
+🔹 Paragraph 51: Head Cluster P51_C1
+  1. you
+  2. You
+
+🔹 Paragraph 52: Head Cluster P52_C1
+  1. I
+  2. my
+  3. Mollie
+
+🔹 Paragraph 53: Head Cluster P53_C1
+  1. Comrade
+  2. you
+  3. you
+
+🔹 Paragraph 54: Head Cluster P54_C1
+  1. Mollie
+  2. she
+
+🔹 Paragraph 55: Head Cluster P55_C1
+  1. Moses
+  2. Moses
+  3. he
+  4. He
+  5. Moses
+  6. Moses
+  7. he
+
+🔹 Paragraph 55: Head Cluster P55_C2
+  1. animals
+  2. they
+
+🔹 Paragraph 55: Head Cluster P55_C3
+  1. country
+  2. It
+  3. Mountain
+  4. Mountain
+
+🔹 Paragraph 55: Head Cluster P55_C4
+  1. pigs
+  2. animals
+  3. them
+  4. pigs
+
+🔹 Paragraph 55: Head Cluster P55_C5
+  1. some
+  2. them
+
+🔹 Paragraph 56: Head Cluster P56_C1
+  1. horses
+  2. two
+  3. themselves
+  4. their
+  5. they
+  6. they
+  7. They
+  8. their
+
+🔹 Paragraph 56: Head Cluster P56_C2
+  1. everything
+  2. it
+
+🔹 Paragraph 56: Head Cluster P56_C3
+  1. meetings
+  2. meetings
+
+🔹 Paragraph 57: Head Cluster P57_C1
+  1. Jones
+  2. he
+  3. He
+  4. him
+  5. he
+  6. his
+  7. His
+
+🔹 Paragraph 58: Head Cluster P58_C1
+  1. Jones
+  2. he
+
+🔹 Paragraph 59: Head Cluster P59_C1
+  1. cows
+  2. animals
+  3. animals
+  4. they
+  5. cows
+  6. animals
+  7. themselves
+  8. animals
+  9. tormentors
+  10. animals
+
+🔹 Paragraph 59: Head Cluster P59_C2
+  1. Jones
+  2. he
+  3. his
+  4. Jones
+  5. his
+  6. his
+
+🔹 Paragraph 59: Head Cluster P59_C3
+  1. One
+  2. her
+
+🔹 Paragraph 59: Head Cluster P59_C4
+  1. shed
+  2. shed
+
+🔹 Paragraph 59: Head Cluster P59_C5
+  1. he
+  2. their
+  3. they
+  4. themselves
+  5. their
+  6. Jones
+  7. themselves
+  8. their
+  9. They
+  10. they
+  11. they
+  12. them
+  13. their
+  14. they
+  15. themselves
+  16. their
+  17. five
+  18. them
+  19. them
+
+🔹 Paragraph 59: Head Cluster P59_C6
+  1. lashing
+  2. This
+
+🔹 Paragraph 59: Head Cluster P59_C7
+  1. men
+  2. men
+
+🔹 Paragraph 60: Head Cluster P60_C1
+  1. Moses
+  2. his
+
+🔹 Paragraph 60: Head Cluster P60_C2
+  1. Jones
+  2. her
+
+🔹 Paragraph 60: Head Cluster P60_C3
+  1. Jones
+  2. his
+  3. them
+  4. they
+  5. Jones
+  6. theirs
+
+🔹 Paragraph 60: Head Cluster P60_C4
+  1. farm
+  2. Farm
+
+🔹 Paragraph 61: Head Cluster P61_C1
+  1. animals
+  2. their
+  3. Their
+  4. they
+  5. animals
+  6. they
+
+🔹 Paragraph 61: Head Cluster P61_C2
+  1. body
+  2. it
+
+🔹 Paragraph 61: Head Cluster P61_C3
+  1. Jones
+  2. Jones
+
+🔹 Paragraph 61: Head Cluster P61_C4
+  1. whips
+  2. whips
+
+🔹 Paragraph 61: Head Cluster P61_C5
+  1. fire
+  2. fire
+
+🔹 Paragraph 63: Head Cluster P63_C1
+  1. Boxer
+  2. he
+  3. he
+  4. his
+
+🔹 Paragraph 63: Head Cluster P63_C2
+  1. hat
+  2. it
+
+🔹 Paragraph 64: Head Cluster P64_C1
+  1. animals
+  2. them
+  3. them
+  4. they
+  5. they
+  6. they
+
+🔹 Paragraph 65: Head Cluster P65_C1
+  1. they
+  2. they
+  3. all
+  4. animals
+  5. them
+  6. theirs
+  7. they
+  8. theirs
+  9. they
+  10. they
+  11. themselves
+  12. They
+  13. they
+  14. they
+  15. they
+  16. they
+  17. they
+  18. their
+
+🔹 Paragraph 65: Head Cluster P65_C2
+  1. pasture
+  2. pasture
+
+🔹 Paragraph 65: Head Cluster P65_C3
+  1. knoll
+  2. it
+
+🔹 Paragraph 65: Head Cluster P65_C4
+  1. earth
+  2. its
+
+🔹 Paragraph 65: Head Cluster P65_C5
+  1. farm
+  2. farm
+
+🔹 Paragraph 66: Head Cluster P66_C1
+  1. door
+  2. That
+  3. door
+
+🔹 Paragraph 66: Head Cluster P66_C2
+  1. they
+  2. they
+  3. They
+  4. their
+  5. They
+
+🔹 Paragraph 66: Head Cluster P66_C3
+  1. Snowball
+  2. their
+
+🔹 Paragraph 66: Head Cluster P66_C4
+  1. Mollie
+  2. she
+  3. She
+  4. her
+  5. herself
+  6. her
+
+🔹 Paragraph 66: Head Cluster P66_C5
+  1. piece
+  2. it
+
+🔹 Paragraph 66: Head Cluster P66_C6
+  1. others
+  2. others
+  3. they
+  4. All
+
+🔹 Paragraph 66: Head Cluster P66_C7
+  1. farmhouse
+  2. house
+  3. farmhouse
+
+🔹 Paragraph 67: Head Cluster P67_C1
+  1. animals
+  2. their
+  3. them
+
+🔹 Paragraph 68: Head Cluster P68_C1
+  1. Comrades
+  2. we
+  3. us
+  4. we
+
+🔹 Paragraph 69: Head Cluster P69_C1
+  1. pigs
+  2. they
+  3. themselves
+  4. pigs
+  5. They
+
+🔹 Paragraph 69: Head Cluster P69_C2
+  1. Snowball
+  2. Snowball
+  3. his
+  4. Snowball
+  5. him
+
+🔹 Paragraph 69: Head Cluster P69_C3
+  1. gate
+  2. gate
+
+🔹 Paragraph 69: Head Cluster P69_C4
+  1. FARM
+  2. its
+  3. This
+
+🔹 Paragraph 69: Head Cluster P69_C5
+  1. they
+  2. Snowball
+  3. they
+  4. They
+  5. their
+
+🔹 Paragraph 69: Head Cluster P69_C6
+  1. Napoleon
+  2. Napoleon
+
+🔹 Paragraph 69: Head Cluster P69_C7
+  1. Commandments
+  2. Commandments
+  3. they
+  4. Commandments
+
+🔹 Paragraph 69: Head Cluster P69_C8
+  1. wall
+  2. wall
+  3. wall
+
+🔹 Paragraph 69: Head Cluster P69_C9
+  1. farm
+  2. Farm
+
+🔹 Paragraph 69: Head Cluster P69_C10
+  1. pig
+  2. himself
+
+🔹 Paragraph 77: Head Cluster P77_C1
+  1. It
+  2. it
+
+🔹 Paragraph 78: Head Cluster P78_C1
+  1. Jones
+  2. his
+
+🔹 Paragraph 79: Head Cluster P79_C1
+  1. cows
+  2. They
+  3. their
+  4. cows
+  5. their
+  6. animals
+
+🔹 Paragraph 79: Head Cluster P79_C2
+  1. milked
+  2. task
+
+🔹 Paragraph 82: Head Cluster P82_C1
+  1. Napoleon
+  2. himself
+  3. I
+
+🔹 Paragraph 82: Head Cluster P82_C2
+  1. milk
+  2. That
+
+🔹 Paragraph 82: Head Cluster P82_C3
+  1. comrades
+  2. comrades
+
+🔹 Paragraph 83: Head Cluster P83_C1
+  1. animals
+  2. they
+
+🔹 Paragraph 84: Head Cluster P84_C1
+  1. they
+  2. their
+  3. they
+
+🔹 Paragraph 85: Head Cluster P85_C1
+  1. animal
+  2. his
+
+🔹 Paragraph 85: Head Cluster P85_C2
+  1. pigs
+  2. they
+  3. they
+  4. pigs
+  5. their
+  6. they
+
+🔹 Paragraph 85: Head Cluster P85_C3
+  1. Jones
+  2. his
+  3. Jones
+  4. his
+
+🔹 Paragraph 85: Head Cluster P85_C4
+  1. Boxer
+  2. themselves
+
+🔹 Paragraph 85: Head Cluster P85_C5
+  1. hay
+  2. it
+
+🔹 Paragraph 85: Head Cluster P85_C6
+  1. ducks
+  2. their
+  3. they
+
+🔹 Paragraph 85: Head Cluster P85_C7
+  1. men
+  2. men
+
+🔹 Paragraph 85: Head Cluster P85_C8
+  1. harvest
+  2. it
+
+🔹 Paragraph 85: Head Cluster P85_C9
+  1. hens
+  2. their
+
+🔹 Paragraph 85: Head Cluster P85_C10
+  1. farm
+  2. farm
+
+🔹 Paragraph 86: Head Cluster P86_C1
+  1. animals
+  2. they
+  3. their
+  4. themselves
+  5. themselves
+  6. them
+  7. animals
+  8. They
+  9. they
+  10. they
+  11. their
+  12. them
+
+🔹 Paragraph 86: Head Cluster P86_C2
+  1. food
+  2. it
+
+🔹 Paragraph 86: Head Cluster P86_C3
+  1. farm
+  2. farm
+  3. farm
+
+🔹 Paragraph 86: Head Cluster P86_C4
+  1. pigs
+  2. their
+
+🔹 Paragraph 86: Head Cluster P86_C5
+  1. Boxer
+  2. his
+  3. Boxer
+  4. He
+  5. he
+  6. his
+  7. he
+  8. He
+  9. him
+  10. His
+  11. I
+  12. he
+  13. his
+
+🔹 Paragraph 87: Head Cluster P87_C1
+  1. Mollie
+  2. her
+  3. cat
+  4. cat
+  5. She
+  6. she
+  7. her
+
+🔹 Paragraph 87: Head Cluster P87_C2
+  1. Benjamin
+  2. He
+  3. his
+  4. he
+  5. he
+  6. he
+  7. he
+
+🔹 Paragraph 87: Head Cluster P87_C3
+  1. work
+  2. it
+
+🔹 Paragraph 87: Head Cluster P87_C4
+  1. Rebellion
+  2. Rebellion
+  3. its
+
+🔹 Paragraph 87: Head Cluster P87_C5
+  1. Jones
+  2. Jones
+
+🔹 Paragraph 88: Head Cluster P88_C1
+  1. Breakfast
+  2. breakfast
+
+🔹 Paragraph 88: Head Cluster P88_C2
+  1. tablecloth
+  2. it
+
+🔹 Paragraph 88: Head Cluster P88_C3
+  1. hoof
+  2. This
+  3. hoof
+
+🔹 Paragraph 88: Head Cluster P88_C4
+  1. flag
+  2. flag
+
+🔹 Paragraph 88: Head Cluster P88_C5
+  1. Snowball
+  2. Snowball
+
+🔹 Paragraph 88: Head Cluster P88_C6
+  1. hoisting
+  2. hoisting
+
+🔹 Paragraph 88: Head Cluster P88_C7
+  1. resolutions
+  2. resolutions
+
+🔹 Paragraph 88: Head Cluster P88_C8
+  1. animals
+  2. their
+
+🔹 Paragraph 88: Head Cluster P88_C9
+  1. Snowball
+  2. two
+  3. them
+
+🔹 Paragraph 88: Head Cluster P88_C10
+  1. suggestion
+  2. it
+
+🔹 Paragraph 88: Head Cluster P88_C11
+  1. assembly
+  2. Meeting
+
+🔹 Paragraph 88: Head Cluster P88_C12
+  1. England
+  2. England
+
+🔹 Paragraph 89: Head Cluster P89_C1
+  1. pigs
+  2. themselves
+  3. they
+  4. they
+
+🔹 Paragraph 89: Head Cluster P89_C2
+  1. Snowball
+  2. himself
+  3. he
+  4. He
+  5. He
+
+🔹 Paragraph 89: Head Cluster P89_C3
+  1. organising
+  2. this
+
+🔹 Paragraph 89: Head Cluster P89_C4
+  1. Committee
+  2. this
+
+🔹 Paragraph 89: Head Cluster P89_C5
+  1. creatures
+  2. They
+
+🔹 Paragraph 89: Head Cluster P89_C6
+  1. generosity
+  2. it
+
+🔹 Paragraph 89: Head Cluster P89_C7
+  1. Committee
+  2. Committee
+  3. it
+
+🔹 Paragraph 89: Head Cluster P89_C8
+  1. cat
+  2. She
+  3. her
+  4. She
+  5. her
+
+🔹 Paragraph 89: Head Cluster P89_C9
+  1. sparrows
+  2. them
+  3. sparrows
+  4. their
+
+🔹 Paragraph 91: Head Cluster P91_C1
+  1. pigs
+  2. they
+
+🔹 Paragraph 91: Head Cluster P91_C2
+  1. dogs
+  2. dogs
+
+🔹 Paragraph 91: Head Cluster P91_C3
+  1. Muriel
+  2. she
+
+🔹 Paragraph 91: Head Cluster P91_C4
+  1. Benjamin
+  2. his
+  3. he
+  4. he
+
+🔹 Paragraph 91: Head Cluster P91_C5
+  1. Boxer
+  2. He
+  3. his
+  4. his
+  5. his
+  6. his
+  7. he
+  8. he
+  9. he
+  10. he
+  11. his
+
+🔹 Paragraph 91: Head Cluster P91_C6
+  1. A
+  2. letters
+
+🔹 Paragraph 91: Head Cluster P91_C7
+  1. E
+  2. them
+  3. A
+
+🔹 Paragraph 91: Head Cluster P91_C8
+  1. letters
+  2. them
+
+🔹 Paragraph 91: Head Cluster P91_C9
+  1. Clover
+  2. Mollie
+  3. her
+  4. She
+
+🔹 Paragraph 91: Head Cluster P91_C10
+  1. letters
+  2. these
+  3. them
+  4. them
+  5. them
+
+🔹 Paragraph 92: Head Cluster P92_C1
+  1. Commandments
+  2. Commandments
+
+🔹 Paragraph 92: Head Cluster P92_C2
+  1. maxim
+  2. This
+
+🔹 Paragraph 92: Head Cluster P92_C3
+  1. Snowball
+  2. he
+  3. Snowball
+
+🔹 Paragraph 92: Head Cluster P92_C4
+  1. principle
+  2. it
+
+🔹 Paragraph 92: Head Cluster P92_C5
+  1. birds
+  2. them
+  3. they
+  4. them
+
+🔹 Paragraph 92: Head Cluster P92_C6
+  1. had
+  2. this
+
+🔹 Paragraph 93: Head Cluster P93_C1
+  1. wing
+  2. It
+
+🔹 Paragraph 93: Head Cluster P93_C2
+  1. man
+  2. he
+  3. his
+
+🔹 Paragraph 94: Head Cluster P94_C1
+  1. birds
+  2. they
+
+🔹 Paragraph 94: Head Cluster P94_C2
+  1. Snowball
+  2. his
+
+🔹 Paragraph 94: Head Cluster P94_C3
+  1. animals
+  2. they
+
+🔹 Paragraph 94: Head Cluster P94_C4
+  1. maxim
+  2. it
+  3. maxim
+  4. it
+  5. it
+
+🔹 Paragraph 94: Head Cluster P94_C5
+  1. sheep
+  2. they
+  3. they
+
+🔹 Paragraph 95: Head Cluster P95_C1
+  1. Napoleon
+  2. He
+  3. Napoleon
+  4. he
+  5. himself
+  6. He
+
+🔹 Paragraph 95: Head Cluster P95_C2
+  1. Jessie
+  2. them
+  3. mothers
+
+🔹 Paragraph 95: Head Cluster P95_C3
+  1. puppies
+  2. they
+  3. them
+  4. their
+  5. their
+  6. them
+  7. them
+  8. their
+
+🔹 Paragraph 96: Head Cluster P96_C1
+  1. milk
+  2. It
+
+🔹 Paragraph 96: Head Cluster P96_C2
+  1. pigs
+  2. animals
+  3. pigs
+  4. pigs
+
+🔹 Paragraph 96: Head Cluster P96_C3
+  1. apples
+  2. these
+
+🔹 Paragraph 96: Head Cluster P96_C4
+  1. windfalls
+  2. windfalls
+
+🔹 Paragraph 96: Head Cluster P96_C5
+  1. murmured
+  2. it
+
+🔹 Paragraph 96: Head Cluster P96_C6
+  1. animals
+  2. others
+
+🔹 Paragraph 97: Head Cluster P97_C1
+  1. Comrades
+  2. You
+  3. comrades
+  4. your
+  5. your
+  6. you
+  7. comrades
+  8. you
+
+🔹 Paragraph 97: Head Cluster P97_C2
+  1. he
+  2. I
+  3. I
+  4. myself
+  5. Squealer
+  6. his
+
+🔹 Paragraph 97: Head Cluster P97_C3
+  1. pigs
+  2. us
+  3. pigs
+  4. us
+  5. we
+  6. we
+  7. pigs
+  8. our
+
+🔹 Paragraph 97: Head Cluster P97_C4
+  1. milk
+  2. them
+  3. things
+
+🔹 Paragraph 97: Head Cluster P97_C5
+  1. Our
+  2. our
+
+🔹 Paragraph 97: Head Cluster P97_C6
+  1. Jones
+  2. Jones
+  3. Jones
+
+🔹 Paragraph 98: Head Cluster P98_C1
+  1. thing
+  2. it
+
+🔹 Paragraph 98: Head Cluster P98_C2
+  1. animals
+  2. they
+  3. them
+  4. they
+
+🔹 Paragraph 98: Head Cluster P98_C3
+  1. milk
+  2. they
+
+🔹 Paragraph 98: Head Cluster P98_C4
+  1. pigs
+  2. pigs
+
+🔹 Paragraph 99: Head Cluster P99_C1
+  1. animals
+  2. them
+  3. them
+
+🔹 Paragraph 100: Head Cluster P100_C1
+  1. Jones
+  2. he
+  3. his
+  4. him
+  5. Jones
+
+🔹 Paragraph 100: Head Cluster P100_C2
+  1. farmers
+  2. they
+  3. them
+
+🔹 Paragraph 100: Head Cluster P100_C3
+  1. each
+  2. he
+  3. his
+
+🔹 Paragraph 100: Head Cluster P100_C4
+  1. farms
+  2. them
+
+🔹 Paragraph 100: Head Cluster P100_C5
+  1. One
+  2. its
+  3. its
+  4. Its
+
+🔹 Paragraph 100: Head Cluster P100_C6
+  1. owner
+  2. his
+
+🔹 Paragraph 100: Head Cluster P100_C7
+  1. farm
+  2. Its
+
+🔹 Paragraph 100: Head Cluster P100_C8
+  1. two
+  2. them
+  3. their
+
+🔹 Paragraph 101: Head Cluster P101_C1
+  1. they
+  2. their
+  3. they
+  4. they
+  5. They
+  6. they
+  7. they
+  8. Frederick
+  9. their
+  10. Frederick
+
+🔹 Paragraph 101: Head Cluster P101_C2
+  1. rebellion
+  2. it
+
+🔹 Paragraph 101: Head Cluster P101_C3
+  1. animals
+  2. themselves
+
+🔹 Paragraph 101: Head Cluster P101_C4
+  1. Farm
+  2. Farm
+  3. it
+  4. Farm
+
+🔹 Paragraph 101: Head Cluster P101_C5
+  1. animals
+  2. themselves
+  3. animals
+
+🔹 Paragraph 101: Head Cluster P101_C6
+  1. animals
+  2. their
+
+🔹 Paragraph 102: Head Cluster P102_C1
+  1. animals
+  2. their
+
+🔹 Paragraph 102: Head Cluster P102_C2
+  1. hunters
+  2. their
+  3. their
+
+🔹 Paragraph 102: Head Cluster P102_C3
+  1. tune
+  2. It
+  3. song
+  4. it
+  5. song
+  6. it
+  7. it
+  8. it
+  9. it
+  10. it
+
+🔹 Paragraph 102: Head Cluster P102_C4
+  1. beings
+  2. their
+  3. they
+  4. they
+  5. They
+  6. they
+  7. beings
+  8. they
+  9. their
+
+🔹 Paragraph 102: Head Cluster P102_C5
+  1. animals
+  2. themselves
+
+🔹 Paragraph 102: Head Cluster P102_C6
+  1. animal
+  2. it
+
+🔹 Paragraph 103: Head Cluster P103_C1
+  1. corn
+  2. it
+
+🔹 Paragraph 103: Head Cluster P103_C2
+  1. Jones
+  2. his
+  3. Jones
+  4. his
+
+🔹 Paragraph 103: Head Cluster P103_C3
+  1. Farm
+  2. farm
+  3. farm
+
+🔹 Paragraph 103: Head Cluster P103_C4
+  1. They
+  2. they
+
+🔹 Paragraph 104: Head Cluster P104_C1
+  1. Snowball
+  2. he
+  3. He
+  4. his
+  5. his
+
+🔹 Paragraph 105: Head Cluster P105_C1
+  1. Snowball
+  2. his
+  3. Snowball
+  4. his
+  5. Snowball
+  6. Snowball
+
+🔹 Paragraph 105: Head Cluster P105_C2
+  1. men
+  2. them
+  3. men
+  4. their
+  5. men
+  6. their
+  7. men
+  8. them
+  9. them
+
+🔹 Paragraph 105: Head Cluster P105_C3
+  1. flew
+  2. this
+
+🔹 Paragraph 105: Head Cluster P105_C4
+  1. pecked
+  2. this
+
+🔹 Paragraph 105: Head Cluster P105_C5
+  1. geese
+  2. geese
+
+🔹 Paragraph 105: Head Cluster P105_C6
+  1. Muriel
+  2. them
+
+🔹 Paragraph 105: Head Cluster P105_C7
+  1. Benjamin
+  2. Benjamin
+  3. his
+
+🔹 Paragraph 105: Head Cluster P105_C8
+  1. men
+  2. their
+  3. their
+
+🔹 Paragraph 105: Head Cluster P105_C9
+  1. pigeons
+  2. animals
+
+🔹 Paragraph 106: Head Cluster P106_C1
+  1. men
+  2. They
+  3. they
+  4. their
+  5. they
+  6. they
+  7. their
+  8. them
+  9. men
+  10. their
+  11. they
+  12. they
+  13. them
+  14. their
+
+🔹 Paragraph 106: Head Cluster P106_C2
+  1. enemies
+  2. them
+
+🔹 Paragraph 106: Head Cluster P106_C3
+  1. rushed
+  2. This
+
+🔹 Paragraph 106: Head Cluster P106_C4
+  1. Snowball
+  2. Snowball
+  3. He
+  4. himself
+  5. Jones
+  6. Jones
+  7. him
+  8. his
+  9. Snowball
+  10. Snowball
+  11. his
+  12. Jones
+  13. Jones
+  14. his
+  15. his
+
+🔹 Paragraph 106: Head Cluster P106_C5
+  1. gun
+  2. gun
+
+🔹 Paragraph 106: Head Cluster P106_C6
+  1. Boxer
+  2. his
+  3. his
+  4. His
+
+🔹 Paragraph 106: Head Cluster P106_C7
+  1. lad
+  2. him
+
+🔹 Paragraph 106: Head Cluster P106_C8
+  1. men
+  2. their
+  3. them
+  4. them
+
+🔹 Paragraph 106: Head Cluster P106_C9
+  1. yard
+  2. yard
+  3. yard
+
+🔹 Paragraph 106: Head Cluster P106_C10
+  1. animals
+  2. They
+  3. them
+
+🔹 Paragraph 106: Head Cluster P106_C11
+  1. cat
+  2. her
+
+🔹 Paragraph 106: Head Cluster P106_C12
+  1. cowman
+  2. his
+  3. he
+
+🔹 Paragraph 107: Head Cluster P107_C1
+  1. one
+  2. Boxer
+  3. his
+
+🔹 Paragraph 107: Head Cluster P107_C2
+  1. lad
+  2. him
+  3. boy
+
+🔹 Paragraph 108: Head Cluster P108_C1
+  1. Boxer
+  2. I
+  3. I
+  4. I
+  5. I
+
+🔹 Paragraph 108: Head Cluster P108_C2
+  1. that
+  2. this
+
+🔹 Paragraph 110: Head Cluster P110_C1
+  1. I
+  2. Boxer
+  3. his
+
+🔹 Paragraph 112: Head Cluster P112_C1
+  1. Mollie
+  2. her
+  3. her
+  4. she
+  5. her
+  6. her
+  7. She
+  8. her
+
+🔹 Paragraph 112: Head Cluster P112_C2
+  1. men
+  2. them
+
+🔹 Paragraph 113: Head Cluster P113_C1
+  1. each
+  2. his
+  3. his
+
+🔹 Paragraph 113: Head Cluster P113_C2
+  1. sheep
+  2. her
+
+🔹 Paragraph 114: Head Cluster P114_C1
+  1. decoration
+  2. It
+
+🔹 Paragraph 115: Head Cluster P115_C1
+  1. battle
+  2. it
+
+🔹 Paragraph 115: Head Cluster P115_C2
+  1. Battle
+  2. that
+  3. Battle
+
+🔹 Paragraph 115: Head Cluster P115_C3
+  1. gun
+  2. gun
+  3. it
+
+🔹 Paragraph 116: Head Cluster P116_C1
+  1. Mollie
+  2. She
+  3. herself
+  4. she
+  5. she
+  6. her
+  7. she
+  8. she
+  9. her
+  10. Mollie
+  11. her
+  12. her
+
+🔹 Paragraph 116: Head Cluster P116_C2
+  1. work
+  2. work
+
+🔹 Paragraph 116: Head Cluster P116_C3
+  1. pool
+  2. water
+
+🔹 Paragraph 117: Head Cluster P117_C1
+  1. Mollie
+  2. she
+  3. I
+  4. you
+  5. I
+  6. you
+  7. I
+  8. I
+  9. I
+  10. you
+  11. you
+  12. your
+  13. Mollie
+
+🔹 Paragraph 117: Head Cluster P117_C2
+  1. One
+  2. Pilkington
+  3. this
+  4. he
+  5. him
+
+🔹 Paragraph 117: Head Cluster P117_C3
+  1. hedge
+  2. hedge
+
+🔹 Paragraph 118: Head Cluster P118_C1
+  1. I
+  2. Mollie
+
+🔹 Paragraph 119: Head Cluster P119_C1
+  1. Mollie
+  2. you
+  3. your
+  4. your
+
+🔹 Paragraph 119: Head Cluster P119_C2
+  1. me
+  2. me
+
+🔹 Paragraph 120: Head Cluster P120_C1
+  1. Mollie
+  2. she
+  3. she
+  4. her
+
+🔹 Paragraph 121: Head Cluster P121_C1
+  1. Clover
+  2. she
+  3. her
+
+🔹 Paragraph 121: Head Cluster P121_C2
+  1. straw
+  2. straw
+
+🔹 Paragraph 122: Head Cluster P122_C1
+  1. Mollie
+  2. her
+  3. her
+  4. She
+  5. her
+  6. her
+  7. Her
+  8. she
+  9. her
+  10. She
+  11. herself
+  12. Mollie
+
+🔹 Paragraph 122: Head Cluster P122_C2
+  1. pigeons
+  2. they
+  3. pigeons
+
+🔹 Paragraph 123: Head Cluster P123_C1
+  1. pigs
+  2. themselves
+  3. pigs
+  4. their
+
+🔹 Paragraph 123: Head Cluster P123_C2
+  1. arrangement
+  2. it
+
+🔹 Paragraph 123: Head Cluster P123_C3
+  1. Snowball
+  2. two
+  3. them
+  4. them
+  5. Snowball
+  6. his
+  7. Snowball
+  8. Snowball
+  9. he
+  10. He
+  11. Snowball
+
+🔹 Paragraph 123: Head Cluster P123_C4
+  1. field
+  2. it
+
+🔹 Paragraph 123: Head Cluster P123_C5
+  1. Napoleon
+  2. Napoleon
+  3. himself
+  4. He
+  5. Napoleon
+  6. his
+  7. his
+
+🔹 Paragraph 123: Head Cluster P123_C6
+  1. sheep
+  2. sheep
+  3. they
+  4. they
+
+🔹 Paragraph 123: Head Cluster P123_C7
+  1. bleating
+  2. this
+
+🔹 Paragraph 123: Head Cluster P123_C8
+  1. animals
+  2. their
+
+🔹 Paragraph 124: Head Cluster P124_C1
+  1. knoll
+  2. this
+  3. This
+
+🔹 Paragraph 124: Head Cluster P124_C2
+  1. farm
+  2. farm
+  3. farm
+
+🔹 Paragraph 124: Head Cluster P124_C3
+  1. stalls
+  2. them
+
+🔹 Paragraph 124: Head Cluster P124_C4
+  1. animals
+  2. they
+  3. their
+  4. them
+  5. they
+  6. their
+  7. their
+
+🔹 Paragraph 124: Head Cluster P124_C5
+  1. Snowball
+  2. Snowball
+
+🔹 Paragraph 125: Head Cluster P125_C1
+  1. Man
+  2. His
+
+🔹 Paragraph 125: Head Cluster P125_C2
+  1. Snowball
+  2. Snowball
+  3. his
+  4. He
+  5. his
+  6. his
+  7. he
+  8. Snowball
+
+🔹 Paragraph 125: Head Cluster P125_C3
+  1. books
+  2. books
+
+🔹 Paragraph 125: Head Cluster P125_C4
+  1. plans
+  2. plans
+  3. drawings
+  4. plans
+  5. plans
+  6. them
+  7. plans
+
+🔹 Paragraph 125: Head Cluster P125_C5
+  1. animals
+  2. All
+
+🔹 Paragraph 125: Head Cluster P125_C6
+  1. Napoleon
+  2. He
+  3. himself
+  4. he
+  5. He
+  6. his
+  7. he
+  8. his
+
+🔹 Paragraph 125: Head Cluster P125_C7
+  1. windmill
+  2. windmill
+
+🔹 Paragraph 125: Head Cluster P125_C8
+  1. shed
+  2. shed
+
+🔹 Paragraph 125: Head Cluster P125_C9
+  1. detail
+  2. them
+
+🔹 Paragraph 126: Head Cluster P126_C1
+  1. windmill
+  2. it
+  3. it
+  4. windmill
+  5. windmill
+
+🔹 Paragraph 126: Head Cluster P126_C2
+  1. dynamos
+  2. these
+
+🔹 Paragraph 126: Head Cluster P126_C3
+  1. Snowball
+  2. Snowball
+  3. he
+  4. he
+  5. Snowball
+
+🔹 Paragraph 126: Head Cluster P126_C4
+  1. animals
+  2. they
+  3. they
+  4. animals
+  5. themselves
+
+🔹 Paragraph 126: Head Cluster P126_C5
+  1. Napoleon
+  2. Napoleon
+
+🔹 Paragraph 126: Head Cluster P126_C6
+  1. Benjamin
+  2. He
+  3. he
+
+🔹 Paragraph 126: Head Cluster P126_C7
+  1. life
+  2. it
+
+🔹 Paragraph 127: Head Cluster P127_C1
+  1. beings
+  2. they
+  3. They
+  4. their
+
+🔹 Paragraph 127: Head Cluster P127_C2
+  1. farm
+  2. farm
+
+🔹 Paragraph 127: Head Cluster P127_C3
+  1. Napoleon
+  2. Napoleon
+  3. Napoleon
+
+🔹 Paragraph 127: Head Cluster P127_C4
+  1. animals
+  2. animals
+  3. themselves
+  4. they
+  5. they
+  6. themselves
+  7. they
+  8. they
+  9. animals
+  10. their
+  11. they
+  12. themselves
+
+🔹 Paragraph 127: Head Cluster P127_C5
+  1. firearms
+  2. them
+
+🔹 Paragraph 127: Head Cluster P127_C6
+  1. Snowball
+  2. Snowball
+  3. one
+  4. Snowball
+
+🔹 Paragraph 127: Head Cluster P127_C7
+  1. farms
+  2. farms
+
+🔹 Paragraph 127: Head Cluster P127_C8
+  1. other
+  2. themselves
+
+🔹 Paragraph 128: Head Cluster P128_C1
+  1. Snowball
+  2. Snowball
+  3. his
+  4. Snowball
+  5. his
+  6. Snowball
+  7. he
+  8. His
+  9. he
+  10. he
+  11. Snowball
+
+🔹 Paragraph 128: Head Cluster P128_C2
+  1. windmill
+  2. windmill
+  3. windmill
+  4. it
+  5. windmill
+
+🔹 Paragraph 128: Head Cluster P128_C3
+  1. Napoleon
+  2. He
+  3. he
+  4. he
+  5. he
+  6. Napoleon
+  7. him
+
+🔹 Paragraph 128: Head Cluster P128_C4
+  1. sheep
+  2. sheep
+
+🔹 Paragraph 128: Head Cluster P128_C5
+  1. animals
+  2. animals
+  3. their
+  4. them
+  5. animals
+
+🔹 Paragraph 128: Head Cluster P128_C6
+  1. stall
+  2. its
+
+🔹 Paragraph 128: Head Cluster P128_C7
+  1. vote
+  2. vote
+
+🔹 Paragraph 129: Head Cluster P129_C1
+  1. dogs
+  2. They
+  3. their
+  4. they
+  5. animals
+  6. dogs
+  7. they
+  8. dogs
+  9. them
+
+🔹 Paragraph 129: Head Cluster P129_C2
+  1. Snowball
+  2. his
+  3. he
+  4. him
+  5. Snowball
+  6. He
+  7. his
+  8. he
+  9. him
+  10. he
+  11. him
+  12. Snowball
+  13. Snowball
+  14. he
+
+🔹 Paragraph 129: Head Cluster P129_C3
+  1. door
+  2. door
+
+🔹 Paragraph 129: Head Cluster P129_C4
+  1. One
+  2. his
+
+🔹 Paragraph 129: Head Cluster P129_C5
+  1. tail
+  2. it
+
+🔹 Paragraph 130: Head Cluster P130_C1
+  1. animals
+  2. dogs
+  3. creatures
+  4. they
+  5. their
+  6. they
+  7. They
+  8. they
+  9. their
+
+🔹 Paragraph 130: Head Cluster P130_C2
+  1. Napoleon
+  2. Napoleon
+  3. him
+
+🔹 Paragraph 131: Head Cluster P131_C1
+  1. Napoleon
+  2. him
+  3. He
+  4. he
+  5. himself
+
+🔹 Paragraph 131: Head Cluster P131_C2
+  1. Major
+  2. his
+
+🔹 Paragraph 131: Head Cluster P131_C3
+  1. Meetings
+  2. They
+
+🔹 Paragraph 131: Head Cluster P131_C4
+  1. presided
+  2. These
+  3. their
+
+🔹 Paragraph 131: Head Cluster P131_C5
+  1. animals
+  2. their
+
+🔹 Paragraph 132: Head Cluster P132_C1
+  1. them
+  2. animals
+  3. them
+  4. pigs
+  5. themselves
+  6. pigs
+  7. sheep
+
+🔹 Paragraph 132: Head Cluster P132_C2
+  1. Several
+  2. they
+
+🔹 Paragraph 132: Head Cluster P132_C3
+  1. Boxer
+  2. He
+  3. his
+  4. his
+  5. his
+  6. he
+
+🔹 Paragraph 132: Head Cluster P132_C4
+  1. porkers
+  2. four
+  3. their
+
+🔹 Paragraph 134: Head Cluster P134_C1
+  1. he
+  2. I
+
+🔹 Paragraph 134: Head Cluster P134_C2
+  1. Napoleon
+  2. himself
+  3. Napoleon
+  4. He
+
+🔹 Paragraph 134: Head Cluster P134_C3
+  1. Comrades
+  2. comrades
+  3. you
+  4. your
+  5. yourselves
+  6. you
+  7. comrades
+  8. you
+
+🔹 Paragraph 134: Head Cluster P134_C4
+  1. leadership
+  2. it
+
+🔹 Paragraph 134: Head Cluster P134_C5
+  1. Snowball
+  2. his
+
+🔹 Paragraph 136: Head Cluster P136_C1
+  1. Squealer
+  2. I
+
+🔹 Paragraph 136: Head Cluster P136_C2
+  1. Battle
+  2. it
+
+🔹 Paragraph 136: Head Cluster P136_C3
+  1. Discipline
+  2. That
+
+🔹 Paragraph 136: Head Cluster P136_C4
+  1. our
+  2. us
+
+🔹 Paragraph 136: Head Cluster P136_C5
+  1. comrades
+  2. you
+
+🔹 Paragraph 136: Head Cluster P136_C6
+  1. Snowball
+  2. Jones
+
+🔹 Paragraph 137: Head Cluster P137_C1
+  1. Jones
+  2. him
+
+🔹 Paragraph 137: Head Cluster P137_C2
+  1. debates
+  2. debates
+
+🔹 Paragraph 137: Head Cluster P137_C3
+  1. it
+  2. it
+
+🔹 Paragraph 137: Head Cluster P137_C4
+  1. Boxer
+  2. he
+  3. his
+
+🔹 Paragraph 137: Head Cluster P137_C5
+  1. Napoleon
+  2. Napoleon
+
+🔹 Paragraph 138: Head Cluster P138_C1
+  1. Snowball
+  2. his
+
+🔹 Paragraph 138: Head Cluster P138_C2
+  1. plans
+  2. plans
+
+🔹 Paragraph 138: Head Cluster P138_C3
+  1. animals
+  2. their
+  3. animals
+  4. they
+  5. they
+  6. animals
+
+🔹 Paragraph 138: Head Cluster P138_C4
+  1. flagstaff
+  2. flag
+
+🔹 Paragraph 138: Head Cluster P138_C5
+  1. skull
+  2. skull
+
+🔹 Paragraph 138: Head Cluster P138_C6
+  1. barn
+  2. barn
+  3. barn
+
+🔹 Paragraph 138: Head Cluster P138_C7
+  1. them
+  2. them
+
+🔹 Paragraph 138: Head Cluster P138_C8
+  1. Napoleon
+  2. Napoleon
+
+🔹 Paragraph 138: Head Cluster P138_C9
+  1. orders
+  2. orders
+
+🔹 Paragraph 138: Head Cluster P138_C10
+  1. week
+  2. week
+
+🔹 Paragraph 139: Head Cluster P139_C1
+  1. Napoleon
+  2. He
+  3. his
+
+🔹 Paragraph 139: Head Cluster P139_C2
+  1. animals
+  2. animals
+  3. their
+
+🔹 Paragraph 139: Head Cluster P139_C3
+  1. built
+  2. task
+
+🔹 Paragraph 139: Head Cluster P139_C4
+  1. plans
+  2. them
+
+🔹 Paragraph 139: Head Cluster P139_C5
+  1. windmill
+  2. windmill
+
+🔹 Paragraph 140: Head Cluster P140_C1
+  1. Napoleon
+  2. he
+  3. Napoleon
+  4. Napoleon
+  5. he
+  6. Napoleon
+  7. He
+
+🔹 Paragraph 140: Head Cluster P140_C2
+  1. windmill
+  2. it
+  3. windmill
+  4. it
+  5. windmill
+
+🔹 Paragraph 140: Head Cluster P140_C3
+  1. Squealer
+  2. Squealer
+  3. he
+  4. Squealer
+  5. He
+  6. his
+  7. Squealer
+  8. him
+  9. his
+
+🔹 Paragraph 140: Head Cluster P140_C4
+  1. Snowball
+  2. Snowball
+  3. Snowball
+  4. his
+
+🔹 Paragraph 140: Head Cluster P140_C5
+  1. plan
+  2. plan
+
+🔹 Paragraph 140: Head Cluster P140_C6
+  1. animals
+  2. animals
+  3. dogs
+  4. they
+
+🔹 Paragraph 141: Head Cluster P141_C1
+  1. animals
+  2. they
+  3. their
+  4. they
+  5. they
+  6. themselves
+  7. their
+  8. them
+
+🔹 Paragraph 142: Head Cluster P142_C1
+  1. work
+  2. work
+  3. it
+
+🔹 Paragraph 142: Head Cluster P142_C2
+  1. animal
+  2. himself
+  3. his
+
+🔹 Paragraph 143: Head Cluster P143_C1
+  1. break
+  2. this
+
+🔹 Paragraph 143: Head Cluster P143_C2
+  1. boulders
+  2. they
+  3. these
+  4. them
+  5. they
+
+🔹 Paragraph 143: Head Cluster P143_C3
+  1. quarry
+  2. quarry
+  3. quarry
+
+🔹 Paragraph 143: Head Cluster P143_C4
+  1. animals
+  2. animals
+  3. they
+
+🔹 Paragraph 143: Head Cluster P143_C5
+  1. stone
+  2. stone
+  3. it
+  4. it
+
+🔹 Paragraph 143: Head Cluster P143_C6
+  1. horses
+  2. horses
+
+🔹 Paragraph 143: Head Cluster P143_C7
+  1. sheep
+  2. sheep
+
+🔹 Paragraph 143: Head Cluster P143_C8
+  1. Muriel
+  2. themselves
+  3. their
+
+🔹 Paragraph 143: Head Cluster P143_C9
+  1. pigs
+  2. pigs
+
+🔹 Paragraph 144: Head Cluster P144_C1
+  1. boulder
+  2. it
+  3. it
+  4. boulder
+  5. boulder
+
+🔹 Paragraph 144: Head Cluster P144_C2
+  1. put
+  2. animals
+  3. themselves
+
+🔹 Paragraph 144: Head Cluster P144_C3
+  1. Boxer
+  2. Boxer
+  3. himself
+  4. him
+  5. his
+  6. his
+  7. his
+  8. him
+  9. himself
+  10. Boxer
+  11. His
+  12. him
+  13. He
+  14. his
+  15. he
+
+🔹 Paragraph 144: Head Cluster P144_C4
+  1. Clover
+  2. her
+
+🔹 Paragraph 144: Head Cluster P144_C5
+  1. cockerel
+  2. him
+
+🔹 Paragraph 144: Head Cluster P144_C6
+  1. quarry
+  2. quarry
+
+🔹 Paragraph 144: Head Cluster P144_C7
+  1. load
+  2. it
+
+🔹 Paragraph 145: Head Cluster P145_C1
+  1. animals
+  2. their
+  3. they
+  4. they
+  5. they
+  6. themselves
+
+🔹 Paragraph 145: Head Cluster P145_C2
+  1. advantage
+  2. it
+
+🔹 Paragraph 145: Head Cluster P145_C3
+  1. summer
+  2. summer
+
+🔹 Paragraph 145: Head Cluster P145_C4
+  1. shortages
+  2. them
+
+🔹 Paragraph 145: Head Cluster P145_C5
+  1. seeds
+  2. these
+
+🔹 Paragraph 146: Head Cluster P146_C1
+  1. animals
+  2. their
+
+🔹 Paragraph 146: Head Cluster P146_C2
+  1. Napoleon
+  2. he
+  3. he
+  4. He
+  5. Napoleon
+
+🔹 Paragraph 146: Head Cluster P146_C3
+  1. money
+  2. it
+
+🔹 Paragraph 146: Head Cluster P146_C4
+  1. hens
+  2. their
+
+🔹 Paragraph 146: Head Cluster P146_C5
+  1. windmill
+  2. windmill
+
+🔹 Paragraph 147: Head Cluster P147_C1
+  1. animals
+  2. animals
+  3. they
+  4. they
+  5. animals
+  6. animals
+
+🔹 Paragraph 147: Head Cluster P147_C2
+  1. passing
+  2. it
+
+🔹 Paragraph 147: Head Cluster P147_C3
+  1. pigs
+  2. their
+  3. they
+
+🔹 Paragraph 147: Head Cluster P147_C4
+  1. Napoleon
+  2. Napoleon
+  3. his
+  4. he
+  5. He
+  6. his
+  7. Napoleon
+  8. his
+  9. his
+
+🔹 Paragraph 147: Head Cluster P147_C5
+  1. Farm
+  2. farm
+  3. Farm
+
+🔹 Paragraph 147: Head Cluster P147_C6
+  1. Whymper
+  2. his
+
+🔹 Paragraph 148: Head Cluster P148_C1
+  1. Squealer
+  2. He
+  3. Squealer
+
+🔹 Paragraph 148: Head Cluster P148_C2
+  1. animals
+  2. them
+
+🔹 Paragraph 148: Head Cluster P148_C3
+  1. resolution
+  2. It
+  3. this
+
+🔹 Paragraph 148: Head Cluster P148_C4
+  1. animals
+  2. them
+  3. you
+  4. you
+  5. comrades
+  6. you
+  7. animals
+  8. they
+
+🔹 Paragraph 148: Head Cluster P148_C5
+  1. resolution
+  2. it
+
+🔹 Paragraph 149: Head Cluster P149_C1
+  1. Whymper
+  2. He
+  3. his
+  4. him
+  5. Whymper
+  6. Whymper
+
+🔹 Paragraph 149: Head Cluster P149_C2
+  1. farm
+  2. Farm
+  3. Farm
+  4. it
+  5. it
+  6. farm
+  7. Farm
+  8. its
+  9. it
+  10. Farm
+
+🔹 Paragraph 149: Head Cluster P149_C3
+  1. animals
+  2. their
+  3. them
+  4. Their
+  5. animals
+  6. their
+
+🔹 Paragraph 149: Head Cluster P149_C4
+  1. relations
+  2. they
+
+🔹 Paragraph 149: Head Cluster P149_C5
+  1. beings
+  2. they
+  3. They
+  4. one
+  5. their
+  6. they
+  7. they
+  8. They
+  9. their
+
+🔹 Paragraph 149: Head Cluster P149_C6
+  1. windmill
+  2. windmill
+  3. it
+  4. it
+
+🔹 Paragraph 149: Head Cluster P149_C7
+  1. respect
+  2. this
+
+🔹 Paragraph 149: Head Cluster P149_C8
+  1. Jones
+  2. his
+
+🔹 Paragraph 149: Head Cluster P149_C9
+  1. Napoleon
+  2. Napoleon
+
+🔹 Paragraph 150: Head Cluster P150_C1
+  1. pigs
+  2. their
+  3. animals
+  4. them
+  5. pigs
+  6. animals
+  7. pigs
+  8. their
+
+🔹 Paragraph 150: Head Cluster P150_C2
+  1. this
+  2. this
+
+🔹 Paragraph 150: Head Cluster P150_C3
+  1. Squealer
+  2. he
+  3. Boxer
+
+🔹 Paragraph 150: Head Cluster P150_C4
+  1. Leader
+  2. he
+
+🔹 Paragraph 150: Head Cluster P150_C5
+  1. some
+  2. they
+
+🔹 Paragraph 150: Head Cluster P150_C6
+  1. Napoleon
+  2. Napoleon
+
+🔹 Paragraph 150: Head Cluster P150_C7
+  1. Clover
+  2. she
+  3. herself
+  4. she
+
+🔹 Paragraph 151: Head Cluster P151_C1
+  1. she
+  2. me
+
+🔹 Paragraph 151: Head Cluster P151_C2
+  1. Commandment
+  2. it
+
+🔹 Paragraph 154: Head Cluster P154_C1
+  1. Commandment
+  2. it
+  3. it
+
+🔹 Paragraph 154: Head Cluster P154_C2
+  1. matter
+  2. its
+
+🔹 Paragraph 155: Head Cluster P155_C1
+  1. You
+  2. comrades
+  3. You
+  4. you
+  5. comrades
+  6. You
+  7. you
+  8. comrades
+  9. You
+  10. you
+
+🔹 Paragraph 155: Head Cluster P155_C2
+  1. beds
+  2. beds
+
+🔹 Paragraph 155: Head Cluster P155_C3
+  1. beds
+  2. they
+
+🔹 Paragraph 155: Head Cluster P155_C4
+  1. We
+  2. we
+  3. we
+  4. us
+  5. our
+  6. us
+  7. our
+
+🔹 Paragraph 155: Head Cluster P155_C5
+  1. he
+  2. I
+
+🔹 Paragraph 156: Head Cluster P156_C1
+  1. pigs
+  2. pigs
+
+🔹 Paragraph 156: Head Cluster P156_C2
+  1. get
+  2. that
+
+🔹 Paragraph 157: Head Cluster P157_C1
+  1. animals
+  2. They
+  3. animals
+  4. they
+  5. their
+  6. animals
+  7. they
+
+🔹 Paragraph 157: Head Cluster P157_C2
+  1. windmill
+  2. It
+  3. mill
+  4. its
+  5. windmill
+
+🔹 Paragraph 157: Head Cluster P157_C3
+  1. Boxer
+  2. his
+
+🔹 Paragraph 157: Head Cluster P157_C4
+  1. walls
+  2. walls
+
+🔹 Paragraph 157: Head Cluster P157_C5
+  1. Benjamin
+  2. he
+
+🔹 Paragraph 158: Head Cluster P158_C1
+  1. buildings
+  2. their
+
+🔹 Paragraph 158: Head Cluster P158_C2
+  1. hens
+  2. they
+
+🔹 Paragraph 158: Head Cluster P158_C3
+  1. animals
+  2. their
+  3. They
+  4. their
+
+🔹 Paragraph 158: Head Cluster P158_C4
+  1. plucked
+  2. this
+
+🔹 Paragraph 159: Head Cluster P159_C1
+  1. they
+  2. them
+  3. all
+  4. their
+  5. they
+  6. they
+
+🔹 Paragraph 159: Head Cluster P159_C2
+  1. it
+  2. its
+
+🔹 Paragraph 159: Head Cluster P159_C3
+  1. Napoleon
+  2. Napoleon
+  3. His
+  4. him
+  5. he
+  6. his
+
+🔹 Paragraph 160: Head Cluster P160_C1
+  1. Comrades
+  2. you
+  3. you
+  4. Comrades
+
+🔹 Paragraph 160: Head Cluster P160_C2
+  1. he
+  2. he
+  3. I
+
+🔹 Paragraph 160: Head Cluster P160_C3
+  1. enemy
+  2. Snowball
+  3. himself
+  4. his
+  5. traitor
+  6. Snowball
+  7. him
+  8. him
+
+🔹 Paragraph 160: Head Cluster P160_C4
+  1. this
+  2. thing
+
+🔹 Paragraph 160: Head Cluster P160_C5
+  1. our
+  2. our
+  3. our
+
+🔹 Paragraph 161: Head Cluster P161_C1
+  1. Snowball
+  2. Snowball
+  3. he
+  4. Snowball
+  5. Snowball
+
+🔹 Paragraph 161: Head Cluster P161_C2
+  1. footprints
+  2. They
+  3. them
+  4. them
+
+🔹 Paragraph 161: Head Cluster P161_C3
+  1. Napoleon
+  2. He
+  3. his
+
+🔹 Paragraph 162: Head Cluster P162_C1
+  1. we
+  2. we
+  3. We
+  4. our
+  5. our
+
+🔹 Paragraph 162: Head Cluster P162_C2
+  1. traitor
+  2. he
+
+🔹 Paragraph 162: Head Cluster P162_C3
+  1. work
+  2. work
+
+🔹 Paragraph 162: Head Cluster P162_C4
+  1. comrades
+  2. comrades
+
+🔹 Paragraph 162: Head Cluster P162_C5
+  1. plans
+  2. they
+
+🔹 Paragraph 162: Head Cluster P162_C6
+  1. windmill
+  2. windmill
+  3. windmill
+  4. mill
+
+🔹 Paragraph 162: Head Cluster P162_C7
+  1. animals
+  2. they
+  3. them
+
+🔹 Paragraph 162: Head Cluster P162_C8
+  1. rebuilding
+  2. rebuilding
+
+🔹 Paragraph 163: Head Cluster P163_C1
+  1. beings
+  2. they
+
+🔹 Paragraph 163: Head Cluster P163_C2
+  1. windmill
+  2. it
+
+🔹 Paragraph 163: Head Cluster P163_C3
+  1. fallen
+  2. this
+
+🔹 Paragraph 163: Head Cluster P163_C4
+  1. walls
+  2. walls
+
+🔹 Paragraph 163: Head Cluster P163_C5
+  1. progress
+  2. it
+  3. it
+
+🔹 Paragraph 163: Head Cluster P163_C6
+  1. animals
+  2. animals
+  3. they
+  4. They
+
+🔹 Paragraph 163: Head Cluster P163_C7
+  1. Boxer
+  2. Squealer
+  3. Boxer
+  4. his
+
+🔹 Paragraph 164: Head Cluster P164_C1
+  1. reduced
+  2. it
+
+🔹 Paragraph 164: Head Cluster P164_C2
+  1. part
+  2. potatoes
+
+🔹 Paragraph 164: Head Cluster P164_C3
+  1. animals
+  2. them
+
+🔹 Paragraph 165: Head Cluster P165_C1
+  1. animals
+  2. they
+  3. themselves
+  4. animals
+
+🔹 Paragraph 165: Head Cluster P165_C2
+  1. Napoleon
+  2. he
+  3. Napoleon
+
+🔹 Paragraph 165: Head Cluster P165_C3
+  1. Whymper
+  2. Whymper
+  3. his
+  4. his
+  5. Whymper
+  6. He
+
+🔹 Paragraph 165: Head Cluster P165_C4
+  1. shed
+  2. shed
+
+🔹 Paragraph 165: Head Cluster P165_C5
+  1. bins
+  2. bins
+
+🔹 Paragraph 165: Head Cluster P165_C6
+  1. world
+  2. world
+
+🔹 Paragraph 165: Head Cluster P165_C7
+  1. Farm
+  2. Farm
+
+🔹 Paragraph 166: Head Cluster P166_C1
+  1. Napoleon
+  2. his
+  3. he
+  4. him
+  5. he
+  6. his
+
+🔹 Paragraph 166: Head Cluster P166_C2
+  1. emerge
+  2. it
+
+🔹 Paragraph 167: Head Cluster P167_C1
+  1. hens
+  2. their
+
+🔹 Paragraph 167: Head Cluster P167_C2
+  1. eggs
+  2. these
+
+🔹 Paragraph 168: Head Cluster P168_C1
+  1. hens
+  2. they
+  3. They
+  4. They
+  5. their
+  6. they
+  7. hens
+  8. Their
+  9. their
+  10. hens
+  11. hens
+  12. they
+  13. their
+
+🔹 Paragraph 168: Head Cluster P168_C2
+  1. sacrifice
+  2. it
+
+🔹 Paragraph 168: Head Cluster P168_C3
+  1. eggs
+  2. eggs
+  3. eggs
+  4. them
+
+🔹 Paragraph 168: Head Cluster P168_C4
+  1. Napoleon
+  2. Napoleon
+  3. He
+
+🔹 Paragraph 168: Head Cluster P168_C5
+  1. hens
+  2. Their
+  3. they
+
+🔹 Paragraph 169: Head Cluster P169_C1
+  1. Snowball
+  2. He
+  3. he
+  4. Snowball
+  5. he
+  6. Snowball
+
+🔹 Paragraph 169: Head Cluster P169_C2
+  1. spinney
+  2. It
+  3. it
+  4. it
+
+🔹 Paragraph 169: Head Cluster P169_C3
+  1. Napoleon
+  2. Napoleon
+  3. Napoleon
+  4. his
+
+🔹 Paragraph 169: Head Cluster P169_C4
+  1. Frederick
+  2. Frederick
+
+🔹 Paragraph 169: Head Cluster P169_C5
+  1. Foxwood
+  2. Foxwood
+
+🔹 Paragraph 169: Head Cluster P169_C6
+  1. Pilkington
+  2. Pilkington
+
+🔹 Paragraph 169: Head Cluster P169_C7
+  1. Pinchfield
+  2. Pinchfield
+
+🔹 Paragraph 170: Head Cluster P170_C1
+  1. animals
+  2. they
+  3. their
+
+🔹 Paragraph 170: Head Cluster P170_C2
+  1. Snowball
+  2. he
+  3. He
+  4. he
+  5. he
+  6. he
+  7. he
+  8. Snowball
+  9. Snowball
+  10. Snowball
+  11. Snowball
+  12. Snowball
+
+🔹 Paragraph 170: Head Cluster P170_C3
+  1. anything
+  2. it
+  3. it
+
+🔹 Paragraph 170: Head Cluster P170_C4
+  1. farm
+  2. farm
+  3. they
+
+🔹 Paragraph 170: Head Cluster P170_C5
+  1. key
+  2. it
+  3. key
+
+🔹 Paragraph 170: Head Cluster P170_C6
+  1. cows
+  2. their
+  3. them
+  4. their
+
+🔹 Paragraph 170: Head Cluster P170_C7
+  1. stalls
+  2. stalls
+
+🔹 Paragraph 171: Head Cluster P171_C1
+  1. Napoleon
+  2. his
+  3. he
+  4. Napoleon
+  5. he
+  6. he
+  7. He
+  8. He
+  9. his
+  10. I
+
+🔹 Paragraph 171: Head Cluster P171_C2
+  1. Snowball
+  2. Snowball
+  3. Snowball
+  4. Snowball
+  5. He
+  6. him
+
+🔹 Paragraph 171: Head Cluster P171_C3
+  1. dogs
+  2. dogs
+  3. their
+
+🔹 Paragraph 172: Head Cluster P172_C1
+  1. animals
+  2. them
+  3. them
+  4. them
+  5. them
+  6. them
+
+🔹 Paragraph 172: Head Cluster P172_C2
+  1. Squealer
+  2. his
+  3. he
+
+🔹 Paragraph 173: Head Cluster P173_C1
+  1. Snowball
+  2. himself
+  3. Snowball
+  4. his
+  5. Snowball
+  6. his
+  7. Snowball
+  8. He
+  9. he
+  10. him
+  11. he
+
+🔹 Paragraph 173: Head Cluster P173_C2
+  1. us
+  2. our
+  3. us
+  4. We
+  5. we
+  6. we
+  7. we
+  8. ourselves
+  9. us
+
+🔹 Paragraph 173: Head Cluster P173_C3
+  1. attack
+  2. attack
+
+🔹 Paragraph 173: Head Cluster P173_C4
+  1. act
+  2. that
+
+🔹 Paragraph 173: Head Cluster P173_C5
+  1. Comrades
+  2. comrades
+  3. you
+  4. comrades
+
+🔹 Paragraph 173: Head Cluster P173_C6
+  1. Jones
+  2. Jones
+
+🔹 Paragraph 173: Head Cluster P173_C7
+  1. was
+  2. It
+  3. this
+
+🔹 Paragraph 173: Head Cluster P173_C8
+  1. Squealer
+  2. my
+
+🔹 Paragraph 174: Head Cluster P174_C1
+  1. animals
+  2. they
+  3. They
+  4. they
+  5. they
+  6. them
+  7. them
+
+🔹 Paragraph 174: Head Cluster P174_C2
+  1. This
+  2. it
+
+🔹 Paragraph 174: Head Cluster P174_C3
+  1. Snowball
+  2. Snowball
+  3. he
+  4. he
+  5. Jones
+  6. his
+  7. his
+  8. Jones
+  9. Boxer
+  10. He
+  11. his
+  12. him
+  13. his
+  14. his
+
+🔹 Paragraph 175: Head Cluster P175_C1
+  1. I
+  2. he
+  3. I
+  4. myself
+
+🔹 Paragraph 175: Head Cluster P175_C2
+  1. Snowball
+  2. him
+  3. him
+
+🔹 Paragraph 176: Head Cluster P176_C1
+  1. our
+  2. we
+  3. we
+  4. us
+  5. our
+
+🔹 Paragraph 177: Head Cluster P177_C1
+  1. he
+  2. him
+
+🔹 Paragraph 178: Head Cluster P178_C1
+  1. Jones
+  2. him
+  3. his
+  4. Snowball
+  5. he
+  6. he
+  7. Jones
+  8. his
+  9. Snowball
+  10. him
+  11. Jones
+
+🔹 Paragraph 178: Head Cluster P178_C2
+  1. Squealer
+  2. I
+  3. I
+  4. Squealer
+
+🔹 Paragraph 178: Head Cluster P178_C3
+  1. you
+  2. you
+  3. comrades
+  4. you
+  5. you
+  6. you
+  7. comrades
+
+🔹 Paragraph 178: Head Cluster P178_C4
+  1. writing
+  2. it
+
+🔹 Paragraph 178: Head Cluster P178_C5
+  1. Leader
+  2. Napoleon
+  3. his
+
+🔹 Paragraph 178: Head Cluster P178_C6
+  1. was
+  2. that
+
+🔹 Paragraph 179: Head Cluster P179_C1
+  1. animals
+  2. they
+  3. they
+
+🔹 Paragraph 179: Head Cluster P179_C2
+  1. scene
+  2. it
+  3. battle
+
+🔹 Paragraph 179: Head Cluster P179_C3
+  1. Squealer
+  2. Boxer
+
+🔹 Paragraph 180: Head Cluster P180_C1
+  1. I
+  2. he
+  3. I
+
+🔹 Paragraph 180: Head Cluster P180_C2
+  1. Snowball
+  2. he
+  3. he
+
+🔹 Paragraph 181: Head Cluster P181_C1
+  1. Squealer
+  2. comrade
+
+🔹 Paragraph 182: Head Cluster P182_C1
+  1. it
+  2. it
+
+🔹 Paragraph 183: Head Cluster P183_C1
+  1. Squealer
+  2. he
+  3. He
+  4. I
+
+🔹 Paragraph 183: Head Cluster P183_C2
+  1. Boxer
+  2. his
+  3. his
+
+🔹 Paragraph 183: Head Cluster P183_C3
+  1. eyes
+  2. eyes
+
+🔹 Paragraph 183: Head Cluster P183_C4
+  1. we
+  2. us
+
+🔹 Paragraph 184: Head Cluster P184_C1
+  1. animals
+  2. they
+  3. animals
+  4. They
+  5. all
+  6. their
+
+🔹 Paragraph 184: Head Cluster P184_C2
+  1. Napoleon
+  2. Napoleon
+  3. his
+  4. he
+  5. himself
+  6. his
+  7. him
+
+🔹 Paragraph 185: Head Cluster P185_C1
+  1. Napoleon
+  2. his
+  3. he
+  4. Napoleon
+  5. Napoleon
+  6. Napoleon
+
+🔹 Paragraph 185: Head Cluster P185_C2
+  1. four
+  2. them
+  3. pigs
+
+🔹 Paragraph 185: Head Cluster P185_C3
+  1. dogs
+  2. dogs
+  3. they
+  4. them
+
+🔹 Paragraph 185: Head Cluster P185_C4
+  1. three
+  2. themselves
+  3. them
+
+🔹 Paragraph 185: Head Cluster P185_C5
+  1. Boxer
+  2. Boxer
+  3. his
+  4. Boxer
+  5. he
+  6. Boxer
+  7. Boxer
+  8. his
+
+🔹 Paragraph 185: Head Cluster P185_C6
+  1. dog
+  2. him
+  3. dog
+  4. dog
+  5. it
+  6. dog
+  7. dog
+
+🔹 Paragraph 185: Head Cluster P185_C7
+  1. two
+  2. their
+  3. their
+
+🔹 Paragraph 185: Head Cluster P185_C8
+  1. hoof
+  2. hoof
+
+🔹 Paragraph 186: Head Cluster P186_C1
+  1. pigs
+  2. their
+  3. them
+  4. their
+  5. They
+  6. they
+  7. they
+  8. they
+  9. they
+  10. They
+  11. them
+  12. they
+  13. their
+
+🔹 Paragraph 186: Head Cluster P186_C2
+  1. Napoleon
+  2. Napoleon
+  3. Napoleon
+
+🔹 Paragraph 186: Head Cluster P186_C3
+  1. confess
+  2. confessed
+  3. confession
+
+🔹 Paragraph 186: Head Cluster P186_C4
+  1. Snowball
+  2. his
+  3. him
+  4. him
+  5. Snowball
+  6. he
+
+🔹 Paragraph 186: Head Cluster P186_C5
+  1. dogs
+  2. their
+
+🔹 Paragraph 187: Head Cluster P187_C1
+  1. hens
+  2. them
+  3. them
+  4. They
+
+🔹 Paragraph 187: Head Cluster P187_C2
+  1. ears
+  2. them
+
+🔹 Paragraph 187: Head Cluster P187_C3
+  1. urinated
+  2. this
+
+🔹 Paragraph 187: Head Cluster P187_C4
+  1. sheep
+  2. she
+
+🔹 Paragraph 187: Head Cluster P187_C5
+  1. Snowball
+  2. Snowball
+  3. Jones
+
+🔹 Paragraph 187: Head Cluster P187_C6
+  1. Napoleon
+  2. Napoleon
+  3. Napoleon
+
+🔹 Paragraph 187: Head Cluster P187_C7
+  1. ram
+  2. him
+  3. he
+
+🔹 Paragraph 188: Head Cluster P188_C1
+  1. animals
+  2. They
+  3. They
+  4. themselves
+  5. they
+  6. all
+  7. them
+  8. themselves
+  9. They
+  10. their
+  11. they
+  12. all
+  13. Clover
+  14. everyone
+  15. animals
+
+🔹 Paragraph 188: Head Cluster P188_C2
+  1. it
+  2. it
+
+🔹 Paragraph 188: Head Cluster P188_C3
+  1. cat
+  2. Boxer
+  3. his
+  4. He
+  5. his
+  6. his
+  7. he
+
+🔹 Paragraph 189: Head Cluster P189_C1
+  1. I
+  2. I
+  3. I
+  4. I
+
+🔹 Paragraph 189: Head Cluster P189_C2
+  1. it
+  2. It
+
+🔹 Paragraph 189: Head Cluster P189_C3
+  1. our
+  2. ourselves
+
+🔹 Paragraph 190: Head Cluster P190_C1
+  1. he
+  2. his
+  3. he
+
+🔹 Paragraph 190: Head Cluster P190_C2
+  1. loads
+  2. them
+
+🔹 Paragraph 191: Head Cluster P191_C1
+  1. animals
+  2. they
+  3. them
+  4. their
+  5. they
+  6. their
+  7. their
+  8. animals
+  9. they
+  10. they
+  11. themselves
+  12. they
+  13. them
+  14. they
+
+🔹 Paragraph 191: Head Cluster P191_C2
+  1. farm
+  2. it
+  3. it
+
+🔹 Paragraph 191: Head Cluster P191_C3
+  1. Clover
+  2. Clover
+  3. her
+  4. she
+  5. her
+  6. she
+  7. herself
+  8. she
+  9. her
+  10. she
+  11. her
+  12. She
+  13. she
+  14. her
+  15. her
+  16. she
+
+🔹 Paragraph 191: Head Cluster P191_C4
+  1. picture
+  2. it
+
+🔹 Paragraph 191: Head Cluster P191_C5
+  1. each
+  2. his
+
+🔹 Paragraph 191: Head Cluster P191_C6
+  1. Major
+  2. Major
+  3. Jones
+  4. Jones
+
+🔹 Paragraph 191: Head Cluster P191_C7
+  1. they
+  2. they
+
+🔹 Paragraph 191: Head Cluster P191_C8
+  1. this
+  2. this
+
+🔹 Paragraph 191: Head Cluster P191_C9
+  1. she
+  2. they
+
+🔹 Paragraph 191: Head Cluster P191_C10
+  1. thoughts
+  2. them
+
+🔹 Paragraph 192: Head Cluster P192_C1
+  1. she
+  2. she
+  3. her
+
+🔹 Paragraph 192: Head Cluster P192_C2
+  1. Beasts
+  2. it
+  3. it
+  4. it
+
+🔹 Paragraph 192: Head Cluster P192_C3
+  1. animals
+  2. they
+  3. they
+
+🔹 Paragraph 193: Head Cluster P193_C1
+  1. singing
+  2. it
+  3. it
+
+🔹 Paragraph 193: Head Cluster P193_C2
+  1. They
+  2. them
+
+🔹 Paragraph 193: Head Cluster P193_C3
+  1. Squealer
+  2. He
+
+🔹 Paragraph 196: Head Cluster P196_C1
+  1. comrade
+  2. Squealer
+
+🔹 Paragraph 196: Head Cluster P196_C2
+  1. It
+  2. Beasts
+  3. Beasts
+  4. song
+
+🔹 Paragraph 196: Head Cluster P196_C3
+  1. Rebellion
+  2. Rebellion
+
+🔹 Paragraph 196: Head Cluster P196_C4
+  1. we
+  2. our
+
+🔹 Paragraph 196: Head Cluster P196_C5
+  1. society
+  2. society
+
+🔹 Paragraph 197: Head Cluster P197_C1
+  1. they
+  2. sheep
+  3. their
+
+🔹 Paragraph 198: Head Cluster P198_C1
+  1. Beasts
+  2. its
+
+🔹 Paragraph 202: Head Cluster P202_C1
+  1. some
+  2. they
+
+🔹 Paragraph 202: Head Cluster P202_C2
+  1. decreed
+  2. it
+  3. this
+
+🔹 Paragraph 202: Head Cluster P202_C3
+  1. executions
+  2. killings
+
+🔹 Paragraph 202: Head Cluster P202_C4
+  1. Clover
+  2. her
+  3. she
+  4. Muriel
+  5. Muriel
+  6. her
+
+🔹 Paragraph 202: Head Cluster P202_C5
+  1. Commandment
+  2. Commandment
+  3. Commandment
+  4. It
+  5. Commandment
+
+🔹 Paragraph 202: Head Cluster P202_C6
+  1. Benjamin
+  2. Benjamin
+  3. he
+
+🔹 Paragraph 202: Head Cluster P202_C7
+  1. animals
+  2. animals
+  3. they
+
+🔹 Paragraph 202: Head Cluster P202_C8
+  1. traitors
+  2. themselves
+
+🔹 Paragraph 203: Head Cluster P203_C1
+  1. animals
+  2. they
+  3. animals
+  4. they
+  5. they
+  6. them
+  7. animals
+  8. they
+  9. they
+  10. they
+
+🔹 Paragraph 203: Head Cluster P203_C2
+  1. windmill
+  2. it
+
+🔹 Paragraph 203: Head Cluster P203_C3
+  1. Jones
+  2. Squealer
+  3. his
+  4. him
+
+🔹 Paragraph 204: Head Cluster P204_C1
+  1. Napoleon
+  2. himself
+  3. he
+  4. he
+  5. his
+  6. him
+  7. Napoleon
+  8. Napoleon
+  9. He
+  10. his
+  11. him
+  12. Napoleon
+
+🔹 Paragraph 205: Head Cluster P205_C1
+  1. Napoleon
+  2. He
+  3. him
+  4. Napoleon
+  5. his
+  6. he
+  7. Napoleon
+  8. Leader
+  9. Napoleon
+
+🔹 Paragraph 205: Head Cluster P205_C2
+  1. his
+  2. Squealer
+  3. his
+
+🔹 Paragraph 205: Head Cluster P205_C3
+  1. hen
+  2. I
+
+🔹 Paragraph 227: Head Cluster P227_C1
+  1. poem
+  2. it
+  3. It
+
+🔹 Paragraph 227: Head Cluster P227_C2
+  1. Napoleon
+  2. Napoleon
+
+🔹 Paragraph 228: Head Cluster P228_C1
+  1. Frederick
+  2. two
+
+🔹 Paragraph 228: Head Cluster P228_C2
+  1. pile
+  2. it
+
+🔹 Paragraph 228: Head Cluster P228_C3
+  1. Frederick
+  2. he
+  3. Frederick
+  4. his
+  5. him
+
+🔹 Paragraph 228: Head Cluster P228_C4
+  1. Farm
+  2. Farm
+
+🔹 Paragraph 228: Head Cluster P228_C5
+  1. Snowball
+  2. Snowball
+
+🔹 Paragraph 228: Head Cluster P228_C6
+  1. hens
+  2. they
+  3. They
+
+🔹 Paragraph 228: Head Cluster P228_C7
+  1. Napoleon
+  2. Napoleon
+  3. Napoleon
+  4. his
+
+🔹 Paragraph 228: Head Cluster P228_C8
+  1. pig
+  2. his
+  3. he
+
+🔹 Paragraph 228: Head Cluster P228_C9
+  1. food
+  2. it
+  3. it
+
+🔹 Paragraph 229: Head Cluster P229_C1
+  1. Napoleon
+  2. he
+  3. Napoleon
+  4. Napoleon
+
+🔹 Paragraph 229: Head Cluster P229_C2
+  1. Pilkington
+  2. Pilkington
+  3. Pilkington
+  4. him
+
+🔹 Paragraph 229: Head Cluster P229_C3
+  1. relations
+  2. they
+
+🔹 Paragraph 229: Head Cluster P229_C4
+  1. animals
+  2. they
+  3. them
+
+🔹 Paragraph 229: Head Cluster P229_C5
+  1. Frederick
+  2. Frederick
+  3. he
+  4. he
+  5. Frederick
+  6. his
+  7. He
+  8. he
+  9. his
+  10. he
+  11. he
+  12. himself
+
+🔹 Paragraph 229: Head Cluster P229_C6
+  1. Farm
+  2. Farm
+
+🔹 Paragraph 229: Head Cluster P229_C7
+  1. magistrates
+  2. they
+
+🔹 Paragraph 229: Head Cluster P229_C8
+  1. dog
+  2. it
+
+🔹 Paragraph 229: Head Cluster P229_C9
+  1. cocks
+  2. their
+
+🔹 Paragraph 229: Head Cluster P229_C10
+  1. animals
+  2. animals
+  3. they
+  4. their
+  5. they
+  6. animals
+  7. them
+
+🔹 Paragraph 229: Head Cluster P229_C11
+  1. Pinchfield
+  2. Farm
+
+🔹 Paragraph 230: Head Cluster P230_C1
+  1. Napoleon
+  2. he
+  3. he
+  4. his
+  5. he
+
+🔹 Paragraph 230: Head Cluster P230_C2
+  1. Frederick
+  2. Frederick
+  3. Frederick
+
+🔹 Paragraph 230: Head Cluster P230_C3
+  1. pigeons
+  2. their
+
+🔹 Paragraph 230: Head Cluster P230_C4
+  1. Snowball
+  2. his
+  3. Snowball
+  4. Snowball
+  5. Snowball
+  6. himself
+  7. he
+
+🔹 Paragraph 230: Head Cluster P230_C5
+  1. gander
+  2. his
+
+🔹 Paragraph 230: Head Cluster P230_C6
+  1. animals
+  2. them
+  3. animals
+
+🔹 Paragraph 230: Head Cluster P230_C7
+  1. Battle
+  2. battle
+
+🔹 Paragraph 230: Head Cluster P230_C8
+  1. censured
+  2. this
+
+🔹 Paragraph 230: Head Cluster P230_C9
+  1. Squealer
+  2. Squealer
+
+🔹 Paragraph 230: Head Cluster P230_C10
+  1. some
+  2. them
+  3. their
+
+🔹 Paragraph 231: Head Cluster P231_C1
+  1. machinery
+  2. it
+
+🔹 Paragraph 231: Head Cluster P231_C2
+  1. windmill
+  2. structure
+  3. masterpiece
+  4. it
+  5. windmill
+  6. mill
+
+🔹 Paragraph 231: Head Cluster P231_C3
+  1. animals
+  2. their
+  3. their
+  4. them
+  5. they
+  6. they
+  7. they
+  8. their
+  9. they
+  10. their
+  11. them
+  12. they
+  13. animals
+  14. their
+
+🔹 Paragraph 231: Head Cluster P231_C4
+  1. Napoleon
+  2. himself
+  3. his
+  4. his
+  5. he
+
+🔹 Paragraph 231: Head Cluster P231_C5
+  1. work
+  2. work
+
+🔹 Paragraph 232: Head Cluster P232_C1
+  1. animals
+  2. They
+
+🔹 Paragraph 232: Head Cluster P232_C2
+  1. Napoleon
+  2. he
+  3. his
+  4. Napoleon
+
+🔹 Paragraph 232: Head Cluster P232_C3
+  1. Frederick
+  2. Frederick
+  3. Frederick
+
+🔹 Paragraph 232: Head Cluster P232_C4
+  1. pile
+  2. it
+
+🔹 Paragraph 233: Head Cluster P233_C1
+  1. pigeons
+  2. their
+  3. animals
+
+🔹 Paragraph 233: Head Cluster P233_C2
+  1. Pilkington
+  2. Pilkington
+  3. Pilkington
+
+🔹 Paragraph 233: Head Cluster P233_C3
+  1. Frederick
+  2. Frederick
+  3. his
+
+🔹 Paragraph 233: Head Cluster P233_C4
+  1. Snowball
+  2. his
+  3. Snowball
+  4. his
+  5. he
+
+🔹 Paragraph 233: Head Cluster P233_C5
+  1. Farm
+  2. Farm
+
+🔹 Paragraph 233: Head Cluster P233_C6
+  1. Foxwood
+  2. Foxwood
+
+🔹 Paragraph 234: Head Cluster P234_C1
+  1. Napoleon
+  2. he
+  3. Napoleon
+  4. he
+  5. Napoleon
+  6. He
+
+🔹 Paragraph 234: Head Cluster P234_C2
+  1. Frederick
+  2. his
+  3. Frederick
+  4. Frederick
+  5. him
+  6. Frederick
+  7. he
+
+🔹 Paragraph 234: Head Cluster P234_C3
+  1. something
+  2. it
+
+🔹 Paragraph 234: Head Cluster P234_C4
+  1. timber
+  2. timber
+
+🔹 Paragraph 235: Head Cluster P235_C1
+  1. timber
+  2. it
+
+🔹 Paragraph 235: Head Cluster P235_C2
+  1. his
+  2. Napoleon
+  3. his
+
+🔹 Paragraph 235: Head Cluster P235_C3
+  1. animals
+  2. animals
+
+🔹 Paragraph 235: Head Cluster P235_C4
+  1. Boxer
+  2. his
+  3. his
+
+🔹 Paragraph 235: Head Cluster P235_C5
+  1. notes
+  2. notes
+  3. things
+
+🔹 Paragraph 236: Head Cluster P236_C1
+  1. Whymper
+  2. his
+  3. his
+
+🔹 Paragraph 236: Head Cluster P236_C2
+  1. bicycle
+  2. it
+
+🔹 Paragraph 237: Head Cluster P237_C1
+  1. Napoleon
+  2. he
+  3. he
+
+🔹 Paragraph 237: Head Cluster P237_C2
+  1. Frederick
+  2. Frederick
+  3. Frederick
+  4. his
+  5. their
+
+🔹 Paragraph 237: Head Cluster P237_C3
+  1. animals
+  2. them
+
+🔹 Paragraph 237: Head Cluster P237_C4
+  1. Foxwood
+  2. Pilkington
+
+🔹 Paragraph 238: Head Cluster P238_C1
+  1. Frederick
+  2. his
+  3. them
+
+🔹 Paragraph 238: Head Cluster P238_C2
+  1. animals
+  2. animals
+  3. they
+  4. they
+  5. animals
+  6. them
+  7. they
+  8. them
+
+🔹 Paragraph 238: Head Cluster P238_C3
+  1. men
+  2. them
+  3. they
+  4. they
+
+🔹 Paragraph 238: Head Cluster P238_C4
+  1. number
+  2. They
+
+🔹 Paragraph 238: Head Cluster P238_C5
+  1. Napoleon
+  2. He
+  3. his
+
+🔹 Paragraph 238: Head Cluster P238_C6
+  1. Pilkington
+  2. his
+  3. Pilkington
+
+🔹 Paragraph 238: Head Cluster P238_C7
+  1. pigeons
+  2. them
+
+🔹 Paragraph 238: Head Cluster P238_C8
+  1. scrap
+  2. it
+
+🔹 Paragraph 239: Head Cluster P239_C1
+  1. Frederick
+  2. them
+  3. men
+
+🔹 Paragraph 239: Head Cluster P239_C2
+  1. Two
+  2. They
+
+🔹 Paragraph 239: Head Cluster P239_C3
+  1. windmill
+  2. windmill
+
+🔹 Paragraph 240: Head Cluster P240_C1
+  1. that
+  2. it
+
+🔹 Paragraph 241: Head Cluster P241_C1
+  1. Benjamin
+  2. Benjamin
+  3. his
+
+🔹 Paragraph 242: Head Cluster P242_C1
+  1. I
+  2. he
+
+🔹 Paragraph 242: Head Cluster P242_C2
+  1. they
+  2. they
+
+🔹 Paragraph 243: Head Cluster P243_C1
+  1. animals
+  2. animals
+  3. themselves
+  4. their
+  5. their
+  6. they
+
+🔹 Paragraph 243: Head Cluster P243_C2
+  1. cloud
+  2. it
+
+🔹 Paragraph 243: Head Cluster P243_C3
+  1. windmill
+  2. windmill
+
+🔹 Paragraph 244: Head Cluster P244_C1
+  1. animals
+  2. them
+  3. they
+  4. their
+  5. they
+  6. they
+  7. them
+  8. animals
+  9. their
+  10. their
+  11. animals
+  12. they
+  13. their
+
+🔹 Paragraph 244: Head Cluster P244_C2
+  1. Napoleon
+  2. his
+  3. Napoleon
+  4. he
+
+🔹 Paragraph 244: Head Cluster P244_C3
+  1. men
+  2. men
+  3. them
+  4. their
+  5. men
+  6. them
+  7. They
+  8. they
+  9. men
+  10. them
+  11. them
+
+🔹 Paragraph 244: Head Cluster P244_C4
+  1. another
+  2. his
+
+🔹 Paragraph 244: Head Cluster P244_C5
+  1. Frederick
+  2. his
+
+🔹 Paragraph 244: Head Cluster P244_C6
+  1. enemy
+  2. enemy
+
+🔹 Paragraph 244: Head Cluster P244_C7
+  1. hedge
+  2. hedge
+
+🔹 Paragraph 245: Head Cluster P245_C1
+  1. They
+  2. they
+  3. they
+  4. their
+  5. them
+  6. they
+  7. their
+  8. they
+
+🔹 Paragraph 245: Head Cluster P245_C2
+  1. windmill
+  2. it
+  3. it
+  4. windmill
+
+🔹 Paragraph 245: Head Cluster P245_C3
+  1. stones
+  2. stones
+  3. them
+
+🔹 Paragraph 246: Head Cluster P246_C1
+  1. they
+  2. them
+  3. animals
+
+🔹 Paragraph 246: Head Cluster P246_C2
+  1. Squealer
+  2. his
+
+🔹 Paragraph 249: Head Cluster P249_C1
+  1. Boxer
+  2. His
+  3. he
+  4. his
+  5. his
+
+🔹 Paragraph 249: Head Cluster P249_C2
+  1. pellets
+  2. themselves
+
+🔹 Paragraph 250: Head Cluster P250_C1
+  1. we
+  2. our
+
+🔹 Paragraph 251: Head Cluster P251_C1
+  1. windmill
+  2. it
+
+🔹 Paragraph 252: Head Cluster P252_C1
+  1. We
+  2. We
+  3. we
+  4. we
+  5. we
+  6. we
+
+🔹 Paragraph 252: Head Cluster P252_C2
+  1. build
+  2. it
+
+🔹 Paragraph 252: Head Cluster P252_C3
+  1. You
+  2. comrade
+
+🔹 Paragraph 252: Head Cluster P252_C4
+  1. ground
+  2. it
+
+🔹 Paragraph 253: Head Cluster P253_C1
+  1. we
+  2. we
+
+🔹 Paragraph 255: Head Cluster P255_C1
+  1. Boxer
+  2. He
+  3. him
+  4. he
+  5. himself
+  6. him
+  7. he
+  8. his
+
+🔹 Paragraph 255: Head Cluster P255_C2
+  1. labour
+  2. task
+
+🔹 Paragraph 255: Head Cluster P255_C3
+  1. muscles
+  2. they
+
+🔹 Paragraph 256: Head Cluster P256_C1
+  1. gun
+  2. it
+  3. gun
+
+🔹 Paragraph 256: Head Cluster P256_C2
+  1. animals
+  2. them
+  3. their
+  4. them
+  5. they
+  6. animals
+
+🔹 Paragraph 256: Head Cluster P256_C3
+  1. Napoleon
+  2. Napoleon
+  3. himself
+  4. Napoleon
+  5. he
+  6. himself
+
+🔹 Paragraph 256: Head Cluster P256_C4
+  1. battle
+  2. battle
+
+🔹 Paragraph 257: Head Cluster P257_C1
+  1. case
+  2. It
+
+🔹 Paragraph 257: Head Cluster P257_C2
+  1. farmhouse
+  2. house
+  3. farmhouse
+  4. farmhouse
+
+🔹 Paragraph 257: Head Cluster P257_C3
+  1. Squealer
+  2. his
+  3. his
+  4. his
+  5. him
+  6. He
+  7. he
+
+🔹 Paragraph 257: Head Cluster P257_C4
+  1. animals
+  2. them
+
+🔹 Paragraph 257: Head Cluster P257_C5
+  1. Napoleon
+  2. Napoleon
+
+🔹 Paragraph 258: Head Cluster P258_C1
+  1. animals
+  2. their
+  3. they
+  4. they
+  5. their
+  6. them
+
+🔹 Paragraph 258: Head Cluster P258_C2
+  1. Leader
+  2. Napoleon
+  3. his
+  4. Napoleon
+
+🔹 Paragraph 258: Head Cluster P258_C3
+  1. Snowball
+  2. Squealer
+
+🔹 Paragraph 259: Head Cluster P259_C1
+  1. Squealer
+  2. he
+
+🔹 Paragraph 259: Head Cluster P259_C2
+  1. Napoleon
+  2. Napoleon
+  3. he
+  4. Napoleon
+  5. Napoleon
+
+🔹 Paragraph 259: Head Cluster P259_C3
+  1. paddock
+  2. it
+  3. It
+  4. it
+
+🔹 Paragraph 260: Head Cluster P260_C1
+  1. animals
+  2. their
+  3. dogs
+  4. animals
+
+🔹 Paragraph 260: Head Cluster P260_C2
+  1. ladder
+  2. it
+
+🔹 Paragraph 260: Head Cluster P260_C3
+  1. Squealer
+  2. Squealer
+  3. him
+  4. he
+
+🔹 Paragraph 260: Head Cluster P260_C4
+  1. incident
+  2. this
+
+🔹 Paragraph 260: Head Cluster P260_C5
+  1. Benjamin
+  2. his
+
+🔹 Paragraph 261: Head Cluster P261_C1
+  1. Muriel
+  2. herself
+
+🔹 Paragraph 261: Head Cluster P261_C2
+  1. Commandments
+  2. them
+
+🔹 Paragraph 261: Head Cluster P261_C3
+  1. animals
+  2. They
+  3. they
+
+🔹 Paragraph 261: Head Cluster P261_C4
+  1. Commandment
+  2. Commandment
+
+🔹 Paragraph 262: Head Cluster P262_C1
+  1. BOXER
+  2. Boxer
+  3. he
+  4. he
+  5. him
+  6. Boxer
+  7. him
+  8. Boxer
+  9. He
+  10. he
+  11. he
+
+🔹 Paragraph 262: Head Cluster P262_C2
+  1. hoof
+  2. hoof
+  3. hoof
+
+🔹 Paragraph 262: Head Cluster P262_C3
+  1. Clover
+  2. Clover
+  3. she
+  4. she
+
+🔹 Paragraph 262: Head Cluster P262_C4
+  1. poultices
+  2. them
+
+🔹 Paragraph 262: Head Cluster P262_C5
+  1. They
+  2. she
+
+🔹 Paragraph 262: Head Cluster P262_C6
+  1. windmill
+  2. windmill
+
+🔹 Paragraph 264: Head Cluster P264_C1
+  1. Squealer
+  2. he
+  3. Squealer
+  4. he
+  5. Squealer
+
+🔹 Paragraph 264: Head Cluster P264_C2
+  1. animals
+  2. they
+
+🔹 Paragraph 264: Head Cluster P264_C3
+  1. readjustment
+  2. it
+
+🔹 Paragraph 264: Head Cluster P264_C4
+  1. figures
+  2. them
+  3. they
+  4. they
+  5. they
+  6. their
+  7. they
+  8. their
+  9. they
+  10. their
+  11. animals
+  12. their
+  13. They
+  14. they
+  15. they
+  16. they
+  17. They
+  18. they
+  19. they
+
+🔹 Paragraph 264: Head Cluster P264_C5
+  1. Jones
+  2. Jones
+  3. Jones
+  4. he
+
+🔹 Paragraph 264: Head Cluster P264_C6
+  1. days
+  2. days
+
+🔹 Paragraph 264: Head Cluster P264_C7
+  1. were
+  2. that
+
+🔹 Paragraph 265: Head Cluster P265_C1
+  1. sows
+  2. them
+
+🔹 Paragraph 265: Head Cluster P265_C2
+  1. pigs
+  2. pigs
+  3. their
+  4. pigs
+  5. their
+  6. They
+  7. their
+
+🔹 Paragraph 265: Head Cluster P265_C3
+  1. Napoleon
+  2. Napoleon
+  3. himself
+
+🔹 Paragraph 265: Head Cluster P265_C4
+  1. garden
+  2. garden
+
+🔹 Paragraph 265: Head Cluster P265_C5
+  1. pigs
+  2. their
+
+🔹 Paragraph 266: Head Cluster P266_C1
+  1. Napoleon
+  2. he
+  3. Napoleon
+  4. himself
+  5. him
+
+🔹 Paragraph 266: Head Cluster P266_C2
+  1. this
+  2. it
+
+🔹 Paragraph 266: Head Cluster P266_C3
+  1. pigs
+  2. them
+  3. pigs
+  4. animals
+  5. animals
+  6. their
+  7. pigs
+
+🔹 Paragraph 266: Head Cluster P266_C4
+  1. hens
+  2. their
+
+🔹 Paragraph 266: Head Cluster P266_C5
+  1. scent
+  2. itself
+  3. it
+
+🔹 Paragraph 267: Head Cluster P267_C1
+  1. hardships
+  2. they
+
+🔹 Paragraph 267: Head Cluster P267_C2
+  1. life
+  2. it
+
+🔹 Paragraph 267: Head Cluster P267_C3
+  1. animals
+  2. their
+  3. animals
+  4. They
+  5. they
+  6. their
+  7. they
+  8. their
+  9. they
+  10. their
+
+🔹 Paragraph 267: Head Cluster P267_C4
+  1. Farm
+  2. farm
+
+🔹 Paragraph 267: Head Cluster P267_C5
+  1. Napoleon
+  2. Napoleon
+  3. Napoleon
+  4. Napoleon
+
+🔹 Paragraph 267: Head Cluster P267_C6
+  1. Boxer
+  2. them
+
+🔹 Paragraph 267: Head Cluster P267_C7
+  1. sheep
+  2. sheep
+  3. they
+  4. sheep
+
+🔹 Paragraph 267: Head Cluster P267_C8
+  1. something
+  2. Demonstration
+
+🔹 Paragraph 267: Head Cluster P267_C9
+  1. anyone
+  2. him
+
+🔹 Paragraph 267: Head Cluster P267_C10
+  1. celebrations
+  2. songs
+
+🔹 Paragraph 267: Head Cluster P267_C11
+  1. Squealer
+  2. Squealer
+
+🔹 Paragraph 267: Head Cluster P267_C12
+  1. cockerel
+  2. cockerel
+
+🔹 Paragraph 268: Head Cluster P268_C1
+  1. Snowball
+  2. Snowball
+  3. Snowball
+
+🔹 Paragraph 268: Head Cluster P268_C2
+  1. Jones
+  2. Jones
+  3. he
+  4. his
+
+🔹 Paragraph 268: Head Cluster P268_C3
+  1. animals
+  2. animals
+
+🔹 Paragraph 268: Head Cluster P268_C4
+  1. candidate
+  2. Napoleon
+
+🔹 Paragraph 269: Head Cluster P269_C1
+  1. raven
+  2. He
+  3. He
+  4. his
+  5. he
+  6. his
+  7. He
+  8. his
+  9. him
+  10. Moses
+  11. his
+  12. him
+
+🔹 Paragraph 269: Head Cluster P269_C2
+  1. Mountain
+  2. it
+  3. Mountain
+  4. Mountain
+
+🔹 Paragraph 269: Head Cluster P269_C3
+  1. animals
+  2. our
+
+🔹 Paragraph 269: Head Cluster P269_C4
+  1. Many
+  2. Their
+  3. they
+
+🔹 Paragraph 269: Head Cluster P269_C5
+  1. pigs
+  2. They
+  3. all
+  4. they
+
+🔹 Paragraph 269: Head Cluster P269_C6
+  1. farm
+  2. farm
+
+🔹 Paragraph 270: Head Cluster P270_C1
+  1. his
+  2. Boxer
+  3. Boxer
+  4. he
+  5. his
+  6. his
+  7. his
+  8. his
+  9. Boxer
+  10. Boxer
+  11. he
+  12. his
+  13. him
+  14. his
+  15. his
+  16. I
+  17. he
+  18. him
+  19. his
+  20. Boxer
+  21. His
+  22. He
+  23. he
+
+🔹 Paragraph 270: Head Cluster P270_C2
+  1. strength
+  2. it
+
+🔹 Paragraph 270: Head Cluster P270_C3
+  1. hide
+  2. it
+
+🔹 Paragraph 271: Head Cluster P271_C1
+  1. Boxer
+  2. He
+  3. Boxer
+  4. He
+  5. his
+
+🔹 Paragraph 271: Head Cluster P271_C2
+  1. rumour
+  2. rumour
+
+🔹 Paragraph 272: Head Cluster P272_C1
+  1. Boxer
+  2. his
+  3. his
+  4. His
+  5. his
+  6. his
+  7. his
+
+🔹 Paragraph 272: Head Cluster P272_C2
+  1. Clover
+  2. her
+
+🔹 Paragraph 273: Head Cluster P273_C1
+  1. Boxer
+  2. you
+
+🔹 Paragraph 274: Head Cluster P274_C1
+  1. my
+  2. Boxer
+  3. I
+  4. me
+  5. I
+  6. I
+  7. my
+  8. me
+
+🔹 Paragraph 274: Head Cluster P274_C2
+  1. you
+  2. you
+
+🔹 Paragraph 274: Head Cluster P274_C3
+  1. Benjamin
+  2. him
+
+🔹 Paragraph 276: Head Cluster P276_C1
+  1. Boxer
+  2. him
+  3. Boxer
+  4. comrade
+  5. Boxer
+  6. Boxer
+  7. he
+  8. his
+  9. his
+  10. him
+
+🔹 Paragraph 276: Head Cluster P276_C2
+  1. Benjamin7
+  2. his
+  3. Benjamin
+
+🔹 Paragraph 276: Head Cluster P276_C3
+  1. Squealer
+  2. Squealer
+  3. He
+  4. Squealer
+
+🔹 Paragraph 276: Head Cluster P276_C4
+  1. animals
+  2. animals
+  3. they
+  4. their
+  5. them
+
+🔹 Paragraph 276: Head Cluster P276_C5
+  1. farm
+  2. farm
+  3. farm
+
+🔹 Paragraph 276: Head Cluster P276_C6
+  1. Willingdon
+  2. Willingdon
+
+🔹 Paragraph 276: Head Cluster P276_C7
+  1. Clover
+  2. Clover
+
+🔹 Paragraph 277: Head Cluster P277_C1
+  1. Boxer
+  2. his
+  3. Boxer
+  4. his
+  5. him
+  6. Boxer
+  7. he
+  8. he
+  9. he
+  10. he
+  11. he
+  12. his
+  13. He
+  14. he
+  15. his
+
+🔹 Paragraph 277: Head Cluster P277_C2
+  1. pigs
+  2. they
+
+🔹 Paragraph 277: Head Cluster P277_C3
+  1. bottle
+  2. it
+
+🔹 Paragraph 277: Head Cluster P277_C4
+  1. Clover
+  2. she
+
+🔹 Paragraph 277: Head Cluster P277_C5
+  1. stall
+  2. stall
+
+🔹 Paragraph 277: Head Cluster P277_C6
+  1. Benjamin
+  2. him
+
+🔹 Paragraph 278: Head Cluster P278_C1
+  1. Boxer
+  2. him
+  3. Boxer
+  4. Boxer
+
+🔹 Paragraph 278: Head Cluster P278_C2
+  1. animals
+  2. they
+  3. they
+  4. animals
+
+🔹 Paragraph 278: Head Cluster P278_C3
+  1. Benjamin
+  2. his
+  3. Benjamin
+  4. him
+  5. he
+
+🔹 Paragraph 278: Head Cluster P278_C4
+  1. pig
+  2. pig
+
+🔹 Paragraph 278: Head Cluster P278_C5
+  1. buildings
+  2. buildings
+
+🔹 Paragraph 278: Head Cluster P278_C6
+  1. van
+  2. van
+  3. its
+
+🔹 Paragraph 279: Head Cluster P279_C1
+  1. animals
+  2. they
+
+🔹 Paragraph 280: Head Cluster P280_C1
+  1. Fools
+  2. them
+  3. Fools
+  4. you
+
+🔹 Paragraph 280: Head Cluster P280_C2
+  1. Benjamin
+  2. his
+
+🔹 Paragraph 281: Head Cluster P281_C1
+  1. Muriel
+  2. her
+
+🔹 Paragraph 281: Head Cluster P281_C2
+  1. Benjamin
+  2. he
+
+🔹 Paragraph 282: Head Cluster P282_C1
+  1. Simmonds
+  2. They
+
+🔹 Paragraph 283: Head Cluster P283_C1
+  1. man
+  2. his
+
+🔹 Paragraph 283: Head Cluster P283_C2
+  1. animals
+  2. animals
+  3. their
+
+🔹 Paragraph 283: Head Cluster P283_C3
+  1. Clover
+  2. her
+  3. Clover
+  4. her
+  5. she
+
+🔹 Paragraph 283: Head Cluster P283_C4
+  1. van
+  2. van
+  3. van
+
+🔹 Paragraph 283: Head Cluster P283_C5
+  1. Boxer
+  2. Boxer
+
+🔹 Paragraph 283: Head Cluster P283_C6
+  1. he
+  2. Boxer
+  3. his
+
+🔹 Paragraph 284: Head Cluster P284_C1
+  1. Boxer
+  2. Boxer
+  3. you
+  4. your
+
+🔹 Paragraph 285: Head Cluster P285_C1
+  1. animals
+  2. them
+  3. animals
+  4. they
+
+🔹 Paragraph 285: Head Cluster P285_C2
+  1. Boxer
+  2. Boxer
+  3. his
+  4. He
+  5. his
+  6. Boxer
+  7. his
+  8. him
+  9. brother
+  10. his
+  11. Boxer
+  12. Boxer
+
+🔹 Paragraph 285: Head Cluster P285_C3
+  1. van
+  2. van
+  3. van
+  4. van
+  5. van
+
+🔹 Paragraph 285: Head Cluster P285_C4
+  1. sound
+  2. sound
+
+🔹 Paragraph 285: Head Cluster P285_C5
+  1. Comrades
+  2. your
+  3. brutes
+  4. their
+  5. their
+
+🔹 Paragraph 285: Head Cluster P285_C6
+  1. face
+  2. face
+
+🔹 Paragraph 285: Head Cluster P285_C7
+  1. window
+  2. window
+
+🔹 Paragraph 285: Head Cluster P285_C8
+  1. gate
+  2. it
+
+🔹 Paragraph 286: Head Cluster P286_C1
+  1. announced
+  2. news
+
+🔹 Paragraph 286: Head Cluster P286_C2
+  1. Squealer
+  2. He
+  3. he
+
+🔹 Paragraph 286: Head Cluster P286_C3
+  1. he
+  2. Boxer
+
+🔹 Paragraph 287: Head Cluster P287_C1
+  1. I
+  2. Squealer
+  3. his
+  4. I
+  5. my
+
+🔹 Paragraph 287: Head Cluster P287_C2
+  1. his
+  2. he
+  3. his
+  4. he
+  5. Napoleon
+  6. Napoleon
+  7. his
+
+🔹 Paragraph 288: Head Cluster P288_C1
+  1. Squealer
+  2. He
+  3. his
+  4. he
+
+🔹 Paragraph 289: Head Cluster P289_C1
+  1. his
+  2. he
+  3. Squealer
+  4. he
+  5. his
+
+🔹 Paragraph 289: Head Cluster P289_C2
+  1. Boxer
+  2. Boxer
+  3. Boxer
+
+🔹 Paragraph 289: Head Cluster P289_C3
+  1. Some
+  2. they
+  3. their
+
+🔹 Paragraph 289: Head Cluster P289_C4
+  1. van
+  2. van
+
+🔹 Paragraph 289: Head Cluster P289_C5
+  1. knacker
+  2. knacker
+
+🔹 Paragraph 290: Head Cluster P290_C1
+  1. Boxer
+  2. he
+  3. comrade
+  4. he
+
+🔹 Paragraph 290: Head Cluster P290_C2
+  1. animals
+  2. their
+  3. they
+  4. their
+
+🔹 Paragraph 291: Head Cluster P291_C1
+  1. Napoleon
+  2. himself
+  3. he
+  4. he
+  5. Napoleon
+  6. his
+  7. Napoleon
+  8. he
+  9. his
+
+🔹 Paragraph 291: Head Cluster P291_C2
+  1. Boxer
+  2. comrade
+  3. Boxer
+  4. Boxer
+  5. Boxer
+
+🔹 Paragraph 291: Head Cluster P291_C3
+  1. their
+  2. pigs
+
+🔹 Paragraph 291: Head Cluster P291_C4
+  1. honour
+  2. honour
+
+🔹 Paragraph 291: Head Cluster P291_C5
+  1. oration
+  2. speech
+
+🔹 Paragraph 292: Head Cluster P292_C1
+  1. farmhouse
+  2. farmhouse
+
+🔹 Paragraph 292: Head Cluster P292_C2
+  1. pigs
+  2. themselves
+
+🔹 Paragraph 294: Head Cluster P294_C1
+  1. Jones
+  2. he
+
+🔹 Paragraph 294: Head Cluster P294_C2
+  1. Boxer
+  2. him
+  3. Boxer
+
+🔹 Paragraph 294: Head Cluster P294_C3
+  1. Clover
+  2. She
+
+🔹 Paragraph 294: Head Cluster P294_C4
+  1. Squealer
+  2. he
+  3. his
+
+🔹 Paragraph 295: Head Cluster P295_C1
+  1. others
+  2. their
+
+🔹 Paragraph 295: Head Cluster P295_C2
+  1. farm
+  2. farm
+
+🔹 Paragraph 295: Head Cluster P295_C3
+  1. horses
+  2. They
+  3. them
+  4. They
+  5. they
+  6. they
+  7. they
+
+🔹 Paragraph 295: Head Cluster P295_C4
+  1. Rebellion
+  2. Rebellion
+
+🔹 Paragraph 295: Head Cluster P295_C5
+  1. Clover
+  2. Clover
+
+🔹 Paragraph 295: Head Cluster P295_C6
+  1. everything
+  2. it
+
+🔹 Paragraph 296: Head Cluster P296_C1
+  1. farm
+  2. it
+  3. farm
+  4. its
+
+🔹 Paragraph 296: Head Cluster P296_C2
+  1. windmill
+  2. it
+  3. windmill
+  4. It
+
+🔹 Paragraph 296: Head Cluster P296_C3
+  1. Whymper
+  2. himself
+
+🔹 Paragraph 296: Head Cluster P296_C4
+  1. windmill
+  2. one
+
+🔹 Paragraph 296: Head Cluster P296_C5
+  1. animals
+  2. animals
+
+🔹 Paragraph 296: Head Cluster P296_C6
+  1. Napoleon
+  2. he
+
+🔹 Paragraph 297: Head Cluster P297_C1
+  1. animals
+  2. themselves
+  3. creatures
+  4. their
+
+🔹 Paragraph 297: Head Cluster P297_C2
+  1. grown
+  2. this
+
+🔹 Paragraph 297: Head Cluster P297_C3
+  1. pigs
+  2. pigs
+  3. pigs
+
+🔹 Paragraph 297: Head Cluster P297_C4
+  1. farm
+  2. farm
+  3. farm
+
+🔹 Paragraph 297: Head Cluster P297_C5
+  1. work
+  2. work
+
+🔹 Paragraph 297: Head Cluster P297_C6
+  1. Squealer
+  2. Squealer
+  3. Squealer
+
+🔹 Paragraph 297: Head Cluster P297_C7
+  1. animals
+  2. them
+
+🔹 Paragraph 297: Head Cluster P297_C8
+  1. things
+  2. These
+  3. they
+  4. they
+
+🔹 Paragraph 297: Head Cluster P297_C9
+  1. pigs
+  2. their
+  3. them
+
+🔹 Paragraph 297: Head Cluster P297_C10
+  1. many
+  2. their
+
+🔹 Paragraph 298: Head Cluster P298_C1
+  1. others
+  2. their
+  3. they
+  4. They
+  5. they
+  6. they
+  7. they
+  8. they
+  9. them
+
+🔹 Paragraph 298: Head Cluster P298_C2
+  1. life
+  2. it
+
+🔹 Paragraph 298: Head Cluster P298_C3
+  1. ones
+  2. their
+  3. They
+  4. they
+  5. their
+  6. they
+
+🔹 Paragraph 298: Head Cluster P298_C4
+  1. animals
+  2. they
+
+🔹 Paragraph 298: Head Cluster P298_C5
+  1. Benjamin
+  2. his
+  3. he
+
+🔹 Paragraph 299: Head Cluster P299_C1
+  1. animals
+  2. they
+  3. their
+  4. them
+  5. they
+  6. their
+
+🔹 Paragraph 299: Head Cluster P299_C2
+  1. Farm
+  2. They
+
+🔹 Paragraph 299: Head Cluster P299_C3
+  1. were
+  2. that
+
+🔹 Paragraph 299: Head Cluster P299_C4
+  1. Republic
+  2. it
+  3. it
+
+🔹 Paragraph 299: Head Cluster P299_C5
+  1. day
+  2. it
+  3. it
+
+🔹 Paragraph 299: Head Cluster P299_C6
+  1. tune
+  2. it
+  3. it
+
+🔹 Paragraph 299: Head Cluster P299_C7
+  1. Beasts
+  2. their
+  3. their
+  4. they
+  5. they
+  6. they
+  7. they
+  8. they
+  9. themselves
+  10. them
+
+🔹 Paragraph 299: Head Cluster P299_C8
+  1. went
+  2. it
+
+🔹 Paragraph 300: Head Cluster P300_C1
+  1. Squealer
+  2. him
+  3. Squealer
+  4. he
+  5. himself
+  6. Squealer
+  7. He
+  8. he
+
+🔹 Paragraph 300: Head Cluster P300_C2
+  1. sheep
+  2. them
+  3. sheep
+  4. sheep
+  5. they
+  6. their
+  7. them
+  8. them
+  9. them
+
+🔹 Paragraph 301: Head Cluster P301_C1
+  1. animals
+  2. their
+  3. animals
+  4. their
+  5. animals
+  6. they
+
+🔹 Paragraph 301: Head Cluster P301_C2
+  1. Clover
+  2. She
+  3. Clover
+
+🔹 Paragraph 301: Head Cluster P301_C3
+  1. yard
+  2. yard
+
+🔹 Paragraph 302: Head Cluster P302_C1
+  1. pig
+  2. his
+
+🔹 Paragraph 303: Head Cluster P303_C1
+  1. Squealer
+  2. his
+  3. he
+
+🔹 Paragraph 303: Head Cluster P303_C2
+  1. file
+  2. their
+  3. them
+
+🔹 Paragraph 303: Head Cluster P303_C3
+  1. walking
+  2. it
+
+🔹 Paragraph 303: Head Cluster P303_C4
+  1. one
+  2. they
+
+🔹 Paragraph 303: Head Cluster P303_C5
+  1. one
+  2. his
+
+🔹 Paragraph 303: Head Cluster P303_C6
+  1. yard
+  2. yard
+
+🔹 Paragraph 303: Head Cluster P303_C7
+  1. Napoleon
+  2. himself
+  3. his
+  4. him
+
+🔹 Paragraph 304: Head Cluster P304_C1
+  1. He
+  2. his
+
+🔹 Paragraph 305: Head Cluster P305_C1
+  1. animals
+  2. their
+  3. they
+
+🔹 Paragraph 307: Head Cluster P307_C1
+  1. sheep
+  2. pigs
+
+🔹 Paragraph 308: Head Cluster P308_C1
+  1. Benjamin
+  2. his
+  3. He
+  4. his
+  5. him
+
+🔹 Paragraph 308: Head Cluster P308_C2
+  1. nose
+  2. It
+
+🔹 Paragraph 308: Head Cluster P308_C3
+  1. Clover
+  2. Her
+  3. she
+
+🔹 Paragraph 308: Head Cluster P308_C4
+  1. wall
+  2. its
+
+🔹 Paragraph 309: Head Cluster P309_C1
+  1. My
+  2. she
+  3. I
+  4. I
+  5. me
+  6. her
+
+🔹 Paragraph 309: Head Cluster P309_C2
+  1. Commandments
+  2. they
+
+🔹 Paragraph 309: Head Cluster P309_C3
+  1. Benjamin
+  2. Benjamin
+  3. his
+  4. he
+
+🔹 Paragraph 309: Head Cluster P309_C4
+  1. wall
+  2. wall
+
+🔹 Paragraph 309: Head Cluster P309_C5
+  1. Commandment
+  2. It
+
+🔹 Paragraph 310: Head Cluster P310_C1
+  1. pigs
+  2. their
+  3. pigs
+  4. themselves
+  5. pigs
+
+🔹 Paragraph 310: Head Cluster P310_C2
+  1. Napoleon
+  2. his
+  3. Napoleon
+  4. himself
+  5. his
+
+🔹 Paragraph 310: Head Cluster P310_C3
+  1. clothes
+  2. them
+
+🔹 Paragraph 310: Head Cluster P310_C4
+  1. Jones
+  2. Jones
+
+🔹 Paragraph 311: Head Cluster P311_C1
+  1. deputation
+  2. They
+  3. they
+
+🔹 Paragraph 311: Head Cluster P311_C2
+  1. farm
+  2. farm
+
+🔹 Paragraph 311: Head Cluster P311_C3
+  1. animals
+  2. They
+  3. their
+
+🔹 Paragraph 312: Head Cluster P312_C1
+  1. animals
+  2. they
+
+🔹 Paragraph 313: Head Cluster P313_C1
+  1. they
+  2. They
+
+🔹 Paragraph 313: Head Cluster P313_C2
+  1. Napoleon
+  2. himself
+
+🔹 Paragraph 313: Head Cluster P313_C3
+  1. table
+  2. table
+
+🔹 Paragraph 314: Head Cluster P314_C1
+  1. pigs
+  2. their
+  3. animals
+
+🔹 Paragraph 315: Head Cluster P315_C1
+  1. Pilkington
+  2. his
+  3. his
+  4. he
+  5. he
+  6. he
+  7. him
+
+🔹 Paragraph 316: Head Cluster P316_C1
+  1. him
+  2. he
+  3. he
+  4. he
+  5. he
+  6. his
+  7. He
+  8. he
+  9. his
+
+🔹 Paragraph 316: Head Cluster P316_C2
+  1. proprietors
+  2. their
+
+🔹 Paragraph 316: Head Cluster P316_C3
+  1. farmers
+  2. They
+  3. their
+  4. their
+
+🔹 Paragraph 316: Head Cluster P316_C4
+  1. Farm
+  2. Farm
+  3. it
+  4. Farm
+
+🔹 Paragraph 316: Head Cluster P316_C5
+  1. he
+  2. their
+  3. they
+  4. he
+  5. they
+  6. their
+
+🔹 Paragraph 316: Head Cluster P316_C6
+  1. Today
+  2. today
+
+🔹 Paragraph 317: Head Cluster P317_C1
+  1. He
+  2. his
+  3. he
+  4. Pilkington
+  5. he
+  6. his
+  7. he
+  8. he
+  9. Pilkington
+  10. he
+
+🔹 Paragraph 317: Head Cluster P317_C2
+  1. Farm
+  2. its
+  3. company
+  4. you
+  5. your
+  6. we
+  7. our
+  8. Farm
+
+🔹 Paragraph 317: Head Cluster P317_C3
+  1. pigs
+  2. Their
+  3. their
+  4. pigs
+
+🔹 Paragraph 317: Head Cluster P317_C4
+  1. witticism
+  2. it
+  3. it
+  4. mot
+
+🔹 Paragraph 318: Head Cluster P318_C1
+  1. he
+  2. he
+  3. Pilkington
+  4. I
+
+🔹 Paragraph 318: Head Cluster P318_C2
+  1. company
+  2. their
+  3. their
+  4. you
+
+🔹 Paragraph 319: Head Cluster P319_C1
+  1. Napoleon
+  2. he
+  3. his
+  4. his
+  5. Napoleon
+  6. his
+  7. he
+
+🔹 Paragraph 319: Head Cluster P319_C2
+  1. mug
+  2. it
+
+🔹 Paragraph 319: Head Cluster P319_C3
+  1. cheering
+  2. cheering
+
+🔹 Paragraph 320: Head Cluster P320_C1
+  1. Napoleon
+  2. He
+  3. he
+  4. he
+  5. his
+  6. he
+  7. he
+  8. his
+
+🔹 Paragraph 320: Head Cluster P320_C2
+  1. himself
+  2. They
+  3. Their
+  4. their
+
+🔹 Paragraph 321: Head Cluster P321_C1
+  1. He
+  2. he
+  3. His
+
+🔹 Paragraph 321: Head Cluster P321_C2
+  1. farm
+  2. farm
+
+🔹 Paragraph 321: Head Cluster P321_C3
+  1. custom
+  2. This
+
+🔹 Paragraph 321: Head Cluster P321_C4
+  1. custom
+  2. This
+
+🔹 Paragraph 321: Head Cluster P321_C5
+  1. skull
+  2. skull
+
+🔹 Paragraph 321: Head Cluster P321_C6
+  1. visitors
+  2. they
+
+🔹 Paragraph 321: Head Cluster P321_C7
+  1. flag
+  2. it
+  3. It
+
+🔹 Paragraph 322: Head Cluster P322_C1
+  1. He
+  2. he
+
+🔹 Paragraph 322: Head Cluster P322_C2
+  1. Pilkington
+  2. Pilkington
+  3. He
+  4. he
+  5. he
+
+🔹 Paragraph 322: Head Cluster P322_C3
+  1. Farm
+  2. farm
+  3. its
+
+🔹 Paragraph 323: Head Cluster P323_C1
+  1. Napoleon
+  2. I
+  3. my
+
+🔹 Paragraph 323: Head Cluster P323_C2
+  1. Gentlemen
+  2. you
+  3. your
+  4. Gentlemen
+
+🔹 Paragraph 323: Head Cluster P323_C3
+  1. toast
+  2. toast
+
+🔹 Paragraph 324: Head Cluster P324_C1
+  1. animals
+  2. them
+
+🔹 Paragraph 324: Head Cluster P324_C2
+  1. pigs
+  2. them
+  3. animals
+
+🔹 Paragraph 324: Head Cluster P324_C3
+  1. it
+  2. it
+
+🔹 Paragraph 324: Head Cluster P324_C4
+  1. company
+  2. their
+
+🔹 Paragraph 325: Head Cluster P325_C1
+  1. they
+  2. they
+  3. They
+
+🔹 Paragraph 325: Head Cluster P325_C2
+  1. quarrel
+  2. trouble
+
+🔹 Paragraph 326: Head Cluster P326_C1
+  1. voices
+  2. they
+
+🔹 Paragraph 326: Head Cluster P326_C2
+  1. man
+  2. man

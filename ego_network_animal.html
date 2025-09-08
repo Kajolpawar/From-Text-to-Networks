@@ -1,0 +1,164 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        
+            <script src="lib/bindings/utils.js"></script>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/dist/vis-network.min.css" integrity="sha512-WgxfT5LWjfszlPHXRmBWHkV2eceiWTOBvrKCNbdgDYTHrT2AeLCGbF4sZlZw3UMN3WtL0tGUoIAKsu8mllg/XA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/vis-network.min.js" integrity="sha512-LnvoEWDFrqGHlHmDD2101OrLcbsfkrzoSpvtSQtxK3RMnRV0eOkhhBN2dXHKRrUU8p2DGRTk35n4O8nWSVe1mQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+            
+        
+<center>
+<h1></h1>
+</center>
+
+<!-- <link rel="stylesheet" href="../node_modules/vis/dist/vis.min.css" type="text/css" />
+<script type="text/javascript" src="../node_modules/vis/dist/vis.js"> </script>-->
+        <link
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6"
+          crossorigin="anonymous"
+        />
+        <script
+          src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf"
+          crossorigin="anonymous"
+        ></script>
+
+
+        <center>
+          <h1></h1>
+        </center>
+        <style type="text/css">
+
+             #mynetwork {
+                 width: 100%;
+                 height: 700px;
+                 background-color: #ffffff;
+                 border: 1px solid lightgray;
+                 position: relative;
+                 float: left;
+             }
+
+             
+
+             
+
+             
+        </style>
+    </head>
+
+
+    <body>
+        <div class="card" style="width: 100%">
+            
+            
+            <div id="mynetwork" class="card-body"></div>
+        </div>
+
+        
+        
+
+        <script type="text/javascript">
+
+              // initialize global variables.
+              var edges;
+              var nodes;
+              var allNodes;
+              var allEdges;
+              var nodeColors;
+              var originalNodes;
+              var network;
+              var container;
+              var options, data;
+              var filter = {
+                  item : '',
+                  property : '',
+                  value : []
+              };
+
+              
+
+              
+
+              // This method is responsible for drawing the graph, returns the drawn network
+              function drawGraph() {
+                  var container = document.getElementById('mynetwork');
+
+                  
+
+                  // parsing and collecting nodes and edges from the python
+                  nodes = new vis.DataSet([{"color": null, "font": {"size": 25}, "id": "thing", "label": "thing", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "clothe", "label": "clothe", "shape": "dot", "size": 30, "title": "Count: 3"}, {"color": null, "font": {"size": 25}, "id": "spinney", "label": "spinney", "shape": "dot", "size": 30, "title": "Count: 2"}, {"color": null, "font": {"size": 25}, "id": "sight", "label": "sight", "shape": "dot", "size": 30, "title": "Count: 4"}, {"color": null, "font": {"size": 25}, "id": "work", "label": "work", "shape": "dot", "size": 30, "title": "Count: 11"}, {"color": null, "font": {"size": 25}, "id": "figure", "label": "figure", "shape": "dot", "size": 30, "title": "Count: 7"}, {"color": null, "font": {"size": 25}, "id": "air", "label": "air", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "Pilkington", "label": "Pilkington", "shape": "dot", "size": 30, "title": "Count: 11"}, {"color": null, "font": {"size": 25}, "id": "victory", "label": "victory", "shape": "dot", "size": 30, "title": "Count: 2"}, {"color": null, "font": {"size": 25}, "id": "boulder", "label": "boulder", "shape": "dot", "size": 30, "title": "Count: 3"}, {"color": null, "font": {"size": 25}, "id": "company", "label": "company", "shape": "dot", "size": 30, "title": "Count: 5"}, {"color": null, "font": {"size": 25}, "id": "mind", "label": "mind", "shape": "dot", "size": 30, "title": "Count: 4"}, {"color": null, "font": {"size": 25}, "id": "tail", "label": "tail", "shape": "dot", "size": 30, "title": "Count: 5"}, {"color": null, "font": {"size": 25}, "id": "way", "label": "way", "shape": "dot", "size": 30, "title": "Count: 9"}, {"color": null, "font": {"size": 25}, "id": "celebration", "label": "celebration", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "cannibalism", "label": "cannibalism", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "ploughland", "label": "ploughland", "shape": "dot", "size": 30, "title": "Count: 2"}, {"color": null, "font": {"size": 25}, "id": "Whymper", "label": "Whymper", "shape": "dot", "size": 30, "title": "Count: 8"}, {"color": null, "font": {"size": 25}, "id": "Jones", "label": "Jones", "shape": "dot", "size": 30, "title": "Count: 15"}, {"color": null, "font": {"size": 25}, "id": "minimum", "label": "minimum", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "Napoleon", "label": "Napoleon", "shape": "dot", "size": 30, "title": "Count: 53"}, {"color": null, "font": {"size": 25}, "id": "squealer", "label": "squealer", "shape": "dot", "size": 30, "title": "Count: 8"}, {"color": null, "font": {"size": 25}, "id": "inspiration", "label": "inspiration", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "man", "label": "man", "shape": "dot", "size": 30, "title": "Count: 24"}, {"color": null, "font": {"size": 25}, "id": "pig", "label": "pig", "shape": "dot", "size": 30, "title": "Count: 31"}, {"color": "red", "font": {"size": 50}, "id": "animal", "label": "animal (MAIN)", "shape": "dot", "size": 100, "title": "Count: 116"}, {"color": null, "font": {"size": 25}, "id": "reason", "label": "reason", "shape": "dot", "size": 30, "title": "Count: 3"}, {"color": null, "font": {"size": 25}, "id": "tune", "label": "tune", "shape": "dot", "size": 30, "title": "Count: 6"}, {"color": null, "font": {"size": 25}, "id": "singing", "label": "singing", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "story", "label": "story", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "eloquence", "label": "eloquence", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "effort", "label": "effort", "shape": "dot", "size": 30, "title": "Count: 2"}, {"color": null, "font": {"size": 25}, "id": "Squealer", "label": "Squealer", "shape": "dot", "size": 30, "title": "Count: 14"}, {"color": null, "font": {"size": 25}, "id": "animals", "label": "animals", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "gate", "label": "gate", "shape": "dot", "size": 30, "title": "Count: 3"}, {"color": null, "font": {"size": 25}, "id": "scene", "label": "scene", "shape": "dot", "size": 30, "title": "Count: 2"}, {"color": null, "font": {"size": 25}, "id": "scent", "label": "scent", "shape": "dot", "size": 30, "title": "Count: 2"}, {"color": null, "font": {"size": 25}, "id": "corn", "label": "corn", "shape": "dot", "size": 30, "title": "Count: 2"}, {"color": null, "font": {"size": 25}, "id": "Snowball", "label": "Snowball", "shape": "dot", "size": 30, "title": "Count: 30"}, {"color": null, "font": {"size": 25}, "id": "affair", "label": "affair", "shape": "dot", "size": 30, "title": "Count: 3"}, {"color": null, "font": {"size": 25}, "id": "hayfield", "label": "hayfield", "shape": "dot", "size": 30, "title": "Count: 2"}, {"color": null, "font": {"size": 25}, "id": "time", "label": "time", "shape": "dot", "size": 30, "title": "Count: 5"}, {"color": null, "font": {"size": 25}, "id": "song", "label": "song", "shape": "dot", "size": 30, "title": "Count: 9"}, {"color": null, "font": {"size": 25}, "id": "pigeon", "label": "pigeon", "shape": "dot", "size": 30, "title": "Count: 3"}, {"color": null, "font": {"size": 25}, "id": "note", "label": "note", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "maxim", "label": "maxim", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "march", "label": "march", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "field", "label": "field", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "expulsion", "label": "expulsion", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "hope", "label": "hope", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "sacrifice", "label": "sacrifice", "shape": "dot", "size": 30, "title": "Count: 3"}, {"color": null, "font": {"size": 25}, "id": "rebellion", "label": "rebellion", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "world", "label": "world", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "ration", "label": "ration", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "pellet", "label": "pellet", "shape": "dot", "size": 30, "title": "Count: 4"}, {"color": null, "font": {"size": 25}, "id": "year", "label": "year", "shape": "dot", "size": 30, "title": "Count: 2"}, {"color": null, "font": {"size": 25}, "id": "alcohol", "label": "alcohol", "shape": "dot", "size": 30, "title": "Count: 2"}, {"color": null, "font": {"size": 25}, "id": "need", "label": "need", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "Moses", "label": "Moses", "shape": "dot", "size": 30, "title": "Count: 4"}, {"color": null, "font": {"size": 25}, "id": "human", "label": "human", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "fill", "label": "fill", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "Frederick", "label": "Frederick", "shape": "dot", "size": 30, "title": "Count: 14"}, {"color": null, "font": {"size": 25}, "id": "interest", "label": "interest", "shape": "dot", "size": 30, "title": "Count: 2"}, {"color": null, "font": {"size": 25}, "id": "food", "label": "food", "shape": "dot", "size": 30, "title": "Count: 6"}, {"color": null, "font": {"size": 25}, "id": "pool", "label": "pool", "shape": "dot", "size": 30, "title": "Count: 2"}, {"color": null, "font": {"size": 25}, "id": "orchard", "label": "orchard", "shape": "dot", "size": 30, "title": "Count: 2"}, {"color": null, "font": {"size": 25}, "id": "thought", "label": "thought", "shape": "dot", "size": 30, "title": "Count: 6"}, {"color": null, "font": {"size": 25}, "id": "farm", "label": "farm", "shape": "dot", "size": 30, "title": "Count: 19"}, {"color": null, "font": {"size": 25}, "id": "news", "label": "news", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "order", "label": "order", "shape": "dot", "size": 30, "title": "Count: 8"}, {"color": null, "font": {"size": 25}, "id": "explosion", "label": "explosion", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "record", "label": "record", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "explanation", "label": "explanation", "shape": "dot", "size": 30, "title": "Count: 2"}, {"color": null, "font": {"size": 25}, "id": "breakfast", "label": "breakfast", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "knife", "label": "knife", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "sheep", "label": "sheep", "shape": "dot", "size": 30, "title": "Count: 13"}]);
+                  edges = new vis.DataSet([{"arrows": "to", "color": "green", "from": "sight", "label": "reconcile (1)", "title": "reconcile (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "sight", "label": "move (1)", "title": "move (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "company", "label": "have (1)", "title": "have (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "minimum", "label": "prevent (1)", "title": "prevent (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "Napoleon", "label": "lead (1)", "title": "lead (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "Napoleon", "label": "call (2)", "title": "call (2)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "Napoleon", "label": "warn (2)", "title": "warn (2)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "Napoleon", "label": "set (1)", "title": "set (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "Napoleon", "label": "order (1)", "title": "order (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "Napoleon", "label": "congratulate (1)", "title": "congratulate (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "Napoleon", "label": "assure (1)", "title": "assure (1)", "to": "animal"}, {"arrows": "to", "color": "orange", "from": "squealer", "label": "!assure (1)", "title": "!assure (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "squealer", "label": "counsel (1)", "title": "counsel (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "squealer", "label": "call (1)", "title": "call (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "squealer", "label": "tell (1)", "title": "tell (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "man", "label": "set (1)", "title": "set (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "pig", "label": "pull (1)", "title": "pull (1)", "to": "animal"}, {"arrows": "to", "color": "red", "from": "animal", "label": "!escape (1)", "title": "!escape (1)", "to": "knife"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "have (1)", "title": "have (1)", "to": "interest"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "begin (1)", "title": "begin (1)", "to": "song"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "sing (1)", "title": "sing (1)", "to": "song"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "hate (1)", "title": "hate (1)", "to": "Moses"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "chase (3)", "title": "chase (3)", "to": "man"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "slam (1)", "title": "slam (1)", "to": "gate"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "chase (1)", "title": "chase (1)", "to": "Jones"}, {"arrows": "to", "color": "red", "from": "animal", "label": "!want (1)", "title": "!want (1)", "to": "Jones"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "follow (1)", "title": "follow (1)", "to": "Jones"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "snuff (1)", "title": "snuff (1)", "to": "scent"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "survey (1)", "title": "survey (1)", "to": "hayfield"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "survey (1)", "title": "survey (1)", "to": "spinney"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "survey (1)", "title": "survey (1)", "to": "ploughland"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "survey (1)", "title": "survey (1)", "to": "orchard"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "survey (1)", "title": "survey (1)", "to": "pool"}, {"arrows": "to", "color": "red", "from": "animal", "label": "!see (1)", "title": "!see (1)", "to": "thing"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "have (1)", "title": "have (1)", "to": "breakfast"}, {"arrows": "to", "color": "red", "from": "animal", "label": "!wear (1)", "title": "!wear (1)", "to": "clothe"}, {"arrows": "to", "color": "red", "from": "animal", "label": "!drink (2)", "title": "!drink (2)", "to": "alcohol"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "harvest (1)", "title": "harvest (1)", "to": "corn"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "get (1)", "title": "get (1)", "to": "maxim"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "practise (1)", "title": "practise (1)", "to": "cannibalism"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "manage (2)", "title": "manage (2)", "to": "affair"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "improve (1)", "title": "improve (1)", "to": "mind"}, {"arrows": "to", "color": "red", "from": "animal", "label": "!make (1)", "title": "!make (1)", "to": "mind"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "waste (1)", "title": "waste (1)", "to": "time"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "send (1)", "title": "send (1)", "to": "pigeon"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "stir (1)", "title": "stir (1)", "to": "rebellion"}, {"arrows": "to", "color": "red", "from": "animal", "label": "!have (1)", "title": "!have (1)", "to": "need"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "wag (1)", "title": "wag (1)", "to": "tail"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "appreciate (2)", "title": "appreciate (2)", "to": "sacrifice"}, {"arrows": "to", "color": "red", "from": "animal", "label": "!grudge (1)", "title": "!grudge (1)", "to": "sacrifice"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "receive (1)", "title": "receive (1)", "to": "order"}, {"arrows": "to", "color": "red", "from": "animal", "label": "!accept (1)", "title": "!accept (1)", "to": "explanation"}, {"arrows": "to", "color": "red", "from": "animal", "label": "!grudge (1)", "title": "!grudge (1)", "to": "effort"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "have (1)", "title": "have (1)", "to": "ration"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "lash (1)", "title": "lash (1)", "to": "boulder"}, {"arrows": "to", "color": "red", "from": "animal", "label": "!have (1)", "title": "!have (1)", "to": "food"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "have (1)", "title": "have (1)", "to": "food"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "avoid (1)", "title": "avoid (1)", "to": "Whymper"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "have (1)", "title": "have (1)", "to": "year"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "bring (1)", "title": "bring (1)", "to": "Napoleon"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "find (1)", "title": "find (1)", "to": "inspiration"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "remember (1)", "title": "remember (1)", "to": "scene"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "make (2)", "title": "make (2)", "to": "way"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "force (1)", "title": "force (1)", "to": "way"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "take (1)", "title": "take (1)", "to": "thought"}, {"arrows": "to", "color": "red", "from": "animal", "label": "!sing (1)", "title": "!sing (1)", "to": "thought"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "sing (1)", "title": "sing (1)", "to": "thought"}, {"arrows": "to", "color": "red", "from": "animal", "label": "!see (1)", "title": "!see (1)", "to": "reason"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "have (1)", "title": "have (1)", "to": "figure"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "prefer (1)", "title": "prefer (1)", "to": "Pilkington"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "distrust (1)", "title": "distrust (1)", "to": "Pilkington"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "drive (1)", "title": "drive (1)", "to": "human"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "inspect (1)", "title": "inspect (1)", "to": "note"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "file (1)", "title": "file (1)", "to": "fill"}, {"arrows": "to", "color": "red", "from": "animal", "label": "!have (1)", "title": "!have (1)", "to": "victory"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "win (1)", "title": "win (1)", "to": "victory"}, {"arrows": "to", "color": "red", "from": "animal", "label": "!face (1)", "title": "!face (1)", "to": "explosion"}, {"arrows": "to", "color": "red", "from": "animal", "label": "!face (1)", "title": "!face (1)", "to": "pellet"}, {"arrows": "to", "color": "red", "from": "animal", "label": "!heed (1)", "title": "!heed (1)", "to": "pellet"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "watch (1)", "title": "watch (1)", "to": "Frederick"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "sniff (1)", "title": "sniff (1)", "to": "air"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "leave (1)", "title": "leave (1)", "to": "work"}, {"arrows": "to", "color": "red", "from": "animal", "label": "!break (1)", "title": "!break (1)", "to": "work"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "finish (1)", "title": "finish (1)", "to": "work"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "do (1)", "title": "do (1)", "to": "work"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "leave (1)", "title": "leave (1)", "to": "march"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "enjoy (1)", "title": "enjoy (1)", "to": "celebration"}, {"arrows": "to", "color": "red", "from": "animal", "label": "!leave (1)", "title": "!leave (1)", "to": "farm"}, {"arrows": "to", "color": "red", "from": "animal", "label": "!give (1)", "title": "!give (1)", "to": "hope"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "know (1)", "title": "know (1)", "to": "tune"}, {"arrows": "to", "color": "red", "from": "animal", "label": "!see (1)", "title": "!see (1)", "to": "sheep"}, {"arrows": "to", "color": "blue", "from": "animal", "label": "weed (1)", "title": "weed (1)", "to": "field"}, {"arrows": "to", "color": "green", "from": "reason", "label": "warn (1)", "title": "warn (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "tune", "label": "teach (1)", "title": "teach (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "singing", "label": "throw (1)", "title": "throw (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "story", "label": "tell (1)", "title": "tell (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "eloquence", "label": "carry (1)", "title": "carry (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "Squealer", "label": "call (1)", "title": "call (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "Squealer", "label": "tell (1)", "title": "tell (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "Squealer", "label": "approach (1)", "title": "approach (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "Squealer", "label": "convince (1)", "title": "convince (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "animals", "label": "league (1)", "title": "league (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "Snowball", "label": "call (1)", "title": "call (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "Snowball", "label": "teach (1)", "title": "teach (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "expulsion", "label": "give (1)", "title": "give (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "world", "label": "watch (1)", "title": "watch (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "news", "label": "make (1)", "title": "make (1)", "to": "animal"}, {"arrows": "to", "color": "green", "from": "record", "label": "have (1)", "title": "have (1)", "to": "animal"}]);
+
+                  nodeColors = {};
+                  allNodes = nodes.get({ returnType: "Object" });
+                  for (nodeId in allNodes) {
+                    nodeColors[nodeId] = allNodes[nodeId].color;
+                  }
+                  allEdges = edges.get({ returnType: "Object" });
+                  // adding nodes and edges to the graph
+                  data = {nodes: nodes, edges: edges};
+
+                  var options = {
+    "configure": {
+        "enabled": false
+    },
+    "edges": {
+        "color": {
+            "inherit": true
+        },
+        "smooth": {
+            "enabled": true,
+            "type": "dynamic"
+        }
+    },
+    "interaction": {
+        "dragNodes": true,
+        "hideEdgesOnDrag": false,
+        "hideNodesOnDrag": false
+    },
+    "physics": {
+        "enabled": true,
+        "forceAtlas2Based": {
+            "avoidOverlap": 0,
+            "centralGravity": 0.01,
+            "damping": 0.4,
+            "gravitationalConstant": -50,
+            "springConstant": 0.08,
+            "springLength": 100
+        },
+        "solver": "forceAtlas2Based",
+        "stabilization": {
+            "enabled": true,
+            "fit": true,
+            "iterations": 1000,
+            "onlyDynamicEdges": false,
+            "updateInterval": 50
+        }
+    }
+};
+
+                  
+
+
+                  
+
+                  network = new vis.Network(container, data, options);
+
+                  
+
+                  
+
+                  
+
+
+                  
+
+                  return network;
+
+              }
+              drawGraph();
+        </script>
+    </body>
+</html>

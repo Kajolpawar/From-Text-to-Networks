@@ -1,0 +1,164 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        
+            <script src="lib/bindings/utils.js"></script>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/dist/vis-network.min.css" integrity="sha512-WgxfT5LWjfszlPHXRmBWHkV2eceiWTOBvrKCNbdgDYTHrT2AeLCGbF4sZlZw3UMN3WtL0tGUoIAKsu8mllg/XA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/vis-network.min.js" integrity="sha512-LnvoEWDFrqGHlHmDD2101OrLcbsfkrzoSpvtSQtxK3RMnRV0eOkhhBN2dXHKRrUU8p2DGRTk35n4O8nWSVe1mQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+            
+        
+<center>
+<h1></h1>
+</center>
+
+<!-- <link rel="stylesheet" href="../node_modules/vis/dist/vis.min.css" type="text/css" />
+<script type="text/javascript" src="../node_modules/vis/dist/vis.js"> </script>-->
+        <link
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6"
+          crossorigin="anonymous"
+        />
+        <script
+          src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf"
+          crossorigin="anonymous"
+        ></script>
+
+
+        <center>
+          <h1></h1>
+        </center>
+        <style type="text/css">
+
+             #mynetwork {
+                 width: 100%;
+                 height: 700px;
+                 background-color: #ffffff;
+                 border: 1px solid lightgray;
+                 position: relative;
+                 float: left;
+             }
+
+             
+
+             
+
+             
+        </style>
+    </head>
+
+
+    <body>
+        <div class="card" style="width: 100%">
+            
+            
+            <div id="mynetwork" class="card-body"></div>
+        </div>
+
+        
+        
+
+        <script type="text/javascript">
+
+              // initialize global variables.
+              var edges;
+              var nodes;
+              var allNodes;
+              var allEdges;
+              var nodeColors;
+              var originalNodes;
+              var network;
+              var container;
+              var options, data;
+              var filter = {
+                  item : '',
+                  property : '',
+                  value : []
+              };
+
+              
+
+              
+
+              // This method is responsible for drawing the graph, returns the drawn network
+              function drawGraph() {
+                  var container = document.getElementById('mynetwork');
+
+                  
+
+                  // parsing and collecting nodes and edges from the python
+                  nodes = new vis.DataSet([{"color": null, "font": {"size": 25}, "id": "set", "label": "set", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "clothe", "label": "clothe", "shape": "dot", "size": 30, "title": "Count: 3"}, {"color": null, "font": {"size": 25}, "id": "chin", "label": "chin", "shape": "dot", "size": 30, "title": "Count: 2"}, {"color": null, "font": {"size": 25}, "id": "place", "label": "place", "shape": "dot", "size": 30, "title": "Count: 6"}, {"color": null, "font": {"size": 25}, "id": "apple", "label": "apple", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "money", "label": "money", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "struggle", "label": "struggle", "shape": "dot", "size": 30, "title": "Count: 2"}, {"color": null, "font": {"size": 25}, "id": "case", "label": "case", "shape": "dot", "size": 30, "title": "Count: 2"}, {"color": null, "font": {"size": 25}, "id": "exercise", "label": "exercise", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "Pilkington", "label": "Pilkington", "shape": "dot", "size": 30, "title": "Count: 11"}, {"color": null, "font": {"size": 25}, "id": "weight", "label": "weight", "shape": "dot", "size": 30, "title": "Count: 2"}, {"color": null, "font": {"size": 25}, "id": "blacksmithing", "label": "blacksmithing", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "dog", "label": "dog", "shape": "dot", "size": 30, "title": "Count: 18"}, {"color": null, "font": {"size": 25}, "id": "boulder", "label": "boulder", "shape": "dot", "size": 30, "title": "Count: 3"}, {"color": null, "font": {"size": 25}, "id": "milk", "label": "milk", "shape": "dot", "size": 30, "title": "Count: 3"}, {"color": "red", "font": {"size": 50}, "id": "pig", "label": "pig (MAIN)", "shape": "dot", "size": 100, "title": "Count: 31"}, {"color": null, "font": {"size": 25}, "id": "animal", "label": "animal", "shape": "dot", "size": 30, "title": "Count: 116"}, {"color": null, "font": {"size": 25}, "id": "voice", "label": "voice", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "residence", "label": "residence", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "comrade", "label": "comrade", "shape": "dot", "size": 30, "title": "Count: 14"}, {"color": null, "font": {"size": 25}, "id": "carpentering", "label": "carpentering", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "art", "label": "art", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "meal", "label": "meal", "shape": "dot", "size": 30, "title": "Count: 2"}, {"color": null, "font": {"size": 25}, "id": "confession", "label": "confession", "shape": "dot", "size": 30, "title": "Count: 1"}, {"color": null, "font": {"size": 25}, "id": "room", "label": "room", "shape": "dot", "size": 30, "title": "Count: 2"}, {"color": null, "font": {"size": 25}, "id": "food", "label": "food", "shape": "dot", "size": 30, "title": "Count: 6"}, {"color": null, "font": {"size": 25}, "id": "leadership", "label": "leadership", "shape": "dot", "size": 30, "title": "Count: 1"}]);
+                  edges = new vis.DataSet([{"arrows": "to", "color": "green", "from": "case", "label": "buy (1)", "title": "buy (1)", "to": "pig"}, {"arrows": "to", "color": "green", "from": "Pilkington", "label": "congratulate (1)", "title": "congratulate (1)", "to": "pig"}, {"arrows": "to", "color": "green", "from": "dog", "label": "drag (1)", "title": "drag (1)", "to": "pig"}, {"arrows": "to", "color": "blue", "from": "pig", "label": "have (1)", "title": "have (1)", "to": "struggle"}, {"arrows": "to", "color": "blue", "from": "pig", "label": "assume (1)", "title": "assume (1)", "to": "leadership"}, {"arrows": "to", "color": "blue", "from": "pig", "label": "walk (1)", "title": "walk (1)", "to": "comrade"}, {"arrows": "to", "color": "blue", "from": "pig", "label": "call (1)", "title": "call (1)", "to": "comrade"}, {"arrows": "to", "color": "blue", "from": "pig", "label": "pull (1)", "title": "pull (1)", "to": "animal"}, {"arrows": "to", "color": "blue", "from": "pig", "label": "set (1)", "title": "set (1)", "to": "room"}, {"arrows": "to", "color": "blue", "from": "pig", "label": "use (1)", "title": "use (1)", "to": "room"}, {"arrows": "to", "color": "blue", "from": "pig", "label": "study (1)", "title": "study (1)", "to": "blacksmithing"}, {"arrows": "to", "color": "blue", "from": "pig", "label": "study (1)", "title": "study (1)", "to": "art"}, {"arrows": "to", "color": "blue", "from": "pig", "label": "study (1)", "title": "study (1)", "to": "carpentering"}, {"arrows": "to", "color": "blue", "from": "pig", "label": "drink (1)", "title": "drink (1)", "to": "milk"}, {"arrows": "to", "color": "blue", "from": "pig", "label": "eat (1)", "title": "eat (1)", "to": "apple"}, {"arrows": "to", "color": "blue", "from": "pig", "label": "drag (1)", "title": "drag (1)", "to": "boulder"}, {"arrows": "to", "color": "blue", "from": "pig", "label": "raise (1)", "title": "raise (1)", "to": "voice"}, {"arrows": "to", "color": "blue", "from": "pig", "label": "take (1)", "title": "take (1)", "to": "residence"}, {"arrows": "to", "color": "blue", "from": "pig", "label": "have (1)", "title": "have (1)", "to": "place"}, {"arrows": "to", "color": "red", "from": "pig", "label": "!take (1)", "title": "!take (1)", "to": "meal"}, {"arrows": "to", "color": "blue", "from": "pig", "label": "finish (1)", "title": "finish (1)", "to": "confession"}, {"arrows": "to", "color": "blue", "from": "pig", "label": "eat (1)", "title": "eat (1)", "to": "food"}, {"arrows": "to", "color": "red", "from": "pig", "label": "!produce (1)", "title": "!produce (1)", "to": "food"}, {"arrows": "to", "color": "blue", "from": "pig", "label": "take (1)", "title": "take (1)", "to": "exercise"}, {"arrows": "to", "color": "blue", "from": "pig", "label": "put (1)", "title": "put (1)", "to": "weight"}, {"arrows": "to", "color": "blue", "from": "pig", "label": "seem (1)", "title": "seem (1)", "to": "weight"}, {"arrows": "to", "color": "blue", "from": "pig", "label": "acquire (1)", "title": "acquire (1)", "to": "money"}, {"arrows": "to", "color": "blue", "from": "pig", "label": "buy (1)", "title": "buy (1)", "to": "set"}, {"arrows": "to", "color": "blue", "from": "pig", "label": "put (1)", "title": "put (1)", "to": "clothe"}, {"arrows": "to", "color": "red", "from": "pig", "label": "!take (1)", "title": "!take (1)", "to": "clothe"}, {"arrows": "to", "color": "blue", "from": "pig", "label": "have (1)", "title": "have (1)", "to": "chin"}]);
+
+                  nodeColors = {};
+                  allNodes = nodes.get({ returnType: "Object" });
+                  for (nodeId in allNodes) {
+                    nodeColors[nodeId] = allNodes[nodeId].color;
+                  }
+                  allEdges = edges.get({ returnType: "Object" });
+                  // adding nodes and edges to the graph
+                  data = {nodes: nodes, edges: edges};
+
+                  var options = {
+    "configure": {
+        "enabled": false
+    },
+    "edges": {
+        "color": {
+            "inherit": true
+        },
+        "smooth": {
+            "enabled": true,
+            "type": "dynamic"
+        }
+    },
+    "interaction": {
+        "dragNodes": true,
+        "hideEdgesOnDrag": false,
+        "hideNodesOnDrag": false
+    },
+    "physics": {
+        "enabled": true,
+        "forceAtlas2Based": {
+            "avoidOverlap": 0,
+            "centralGravity": 0.01,
+            "damping": 0.4,
+            "gravitationalConstant": -50,
+            "springConstant": 0.08,
+            "springLength": 100
+        },
+        "solver": "forceAtlas2Based",
+        "stabilization": {
+            "enabled": true,
+            "fit": true,
+            "iterations": 1000,
+            "onlyDynamicEdges": false,
+            "updateInterval": 50
+        }
+    }
+};
+
+                  
+
+
+                  
+
+                  network = new vis.Network(container, data, options);
+
+                  
+
+                  
+
+                  
+
+
+                  
+
+                  return network;
+
+              }
+              drawGraph();
+        </script>
+    </body>
+</html>
